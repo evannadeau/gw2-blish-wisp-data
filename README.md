@@ -8,6 +8,7 @@ Achievement data that the Wisp module for [Blish HUD](https://blishhud.com/) dow
 - `data/quest_order.json`: story quest id -> [chapter number, sort key, step number], read from each quest page's Story infobox on the wiki. Wisp uses it to list quests in play order. Not every quest has an entry.
 - `data/quest_paths.json`: story quest id -> {"p": previous quest ids, "n": next quest ids}, from the prev/next links on the same wiki infobox. Where a quest has several next ids, the story branches. Wisp uses it to show the path a character took.
 - `data/quest_unavailable.json`: story quest ids the game does not currently offer (Wisp hides them). Edit it if that changes.
+- `data/story_achievements.json`: story id -> achievement ids related to that story, matched by name from the public API's achievement categories (and hand-mapped for a few). Names only, so some links are loose.
 - `data/version.json`: version and checksums, so the module only re-downloads when something changed.
 
 The two achievement files are byte-for-byte copies of the data Quarry and Denrage's Achievement Tracker publish (MD5s in `version.json` match). `quest_order.json` is new in this repo.
