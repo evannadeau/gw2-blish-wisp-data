@@ -5,9 +5,10 @@ Achievement data that the Wisp module for [Blish HUD](https://blishhud.com/) dow
 ## Contents
 - `data/achievement_data.json`: achievement names, wiki links, prerequisites, titles, rewards and in-game text.
 - `data/achievement_tables.json`: the objective tables from each achievement's wiki page.
+- `data/quest_order.json`: story quest id -> [chapter number, sort key, step number], read from each quest page's Story infobox on the wiki. Wisp uses it to list quests in play order. Not every quest has an entry.
 - `data/version.json`: version and checksums, so the module only re-downloads when something changed.
 
-These files are byte-for-byte copies of the data Quarry and Denrage's Achievement Tracker publish (MD5s in `version.json` match).
+The two achievement files are byte-for-byte copies of the data Quarry and Denrage's Achievement Tracker publish (MD5s in `version.json` match). `quest_order.json` is new in this repo.
 
 ## Where it comes from and licence
 The data was gathered from the [Guild Wars 2 Wiki](https://wiki.guildwars2.com/). Per the wiki's copyright page, content written by its contributors is available under the GNU Free Documentation License 1.3. Content from Guild Wars 2 itself (game text, concept art, renderings and similar) stays with ArenaNet or NCsoft and is not licensed under the GFDL. In-game text in these files, such as achievement descriptions and hints, is ArenaNet's.
