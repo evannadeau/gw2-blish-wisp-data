@@ -112,6 +112,19 @@ FINISH = (
 )
 
 
+# Done in the open world or a public instance, whatever instance the wiki page names.
+PUBLIC = {
+    # The Twisted Marionette
+    1304, 1305, 1306, 1307, 1308, 1310, 1311, 1312, 1313, 1314, 5848, 5852, 5854, 5857, 5858, 6787,
+    # The Dragonstorm encounter
+    5689, 5690, 5694, 5695, 5696, 5699, 5701, 5702, 5707, 5710, 5966,
+    # Meta-events in Dragon's End and Inner Nayos
+    6171, 8148,
+    # Kessex Hills and the Edge of the Mists
+    1089, 1346, 6759, 6802,
+}
+
+
 def instances(rows, achievements, quests, stories, links):
     """Achievement id -> [quest or story name, finish only]."""
     names = {}
@@ -125,7 +138,8 @@ def instances(rows, achievements, quests, stories, links):
             linked.setdefault(achievement, []).extend(q["name"].strip() for q in quests if q["story"] == int(story))
 
     def named(text):
-        text = plain(text).split("\n")[0]
+        # A page may point at a section: "Empty#Unruffled".
+        text = plain(text).split("\n")[0].split("#")[0]
         tries = (text, text.split("\u2014")[0], re.sub(r"\s*\([^)]*\)$", "", text))
         return next((names[key(t)] for t in tries if key(t) in names), None)
 
@@ -133,7 +147,9 @@ def instances(rows, achievements, quests, stories, links):
         row = rows.get(achievement["id"], {})
         requirement = plain(achievement["requirement"])
         description = plain(achievement["description"])
-        page = named(row.get("page", ""))
+        # A link into a category page isn't an instance.
+        link = row.get("page", "")
+        page = None if "(achievements)" in link else named(link)
         # "Attend ..." is finished by being there.
         attend = 1 if requirement.startswith("Attend ") else 0
 
@@ -180,7 +196,7 @@ def instances(rows, achievements, quests, stories, links):
     result = {}
     for achievement in achievements:
         meta = "CategoryDisplay" in achievement.get("flags", []) or rows.get(achievement["id"], {}).get("type") == "meta"
-        placed = None if meta else place(achievement)
+        placed = None if meta or achievement["id"] in PUBLIC else place(achievement)
         if placed:
             # A completed journal entry is the finish, wherever its name led.
             done = re.match(r"Journal:.*\sCompleted?\s*$", plain(achievement["description"]))
