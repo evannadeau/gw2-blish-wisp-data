@@ -125,6 +125,14 @@ PUBLIC = {
 }
 
 
+# Playing the instance through always awards these, but the requirement's wording doesn't say so. Read one
+# by one; anything with a condition, a count, a choice or an optional step stays off the list.
+FINISH_IDS = {
+    # Living World Season 1 story missions, and their Visions of the Past replays
+    539, 540, 541, 542, 543, 569, 663, 664, 666, 688, 815, 1100, 1131, 1345, 1508, 1510, 5183, 5232, 5238,
+}
+
+
 def instances(rows, achievements, quests, stories, links):
     """Achievement id -> [quest or story name, finish only]."""
     names = {}
@@ -198,9 +206,11 @@ def instances(rows, achievements, quests, stories, links):
         meta = "CategoryDisplay" in achievement.get("flags", []) or rows.get(achievement["id"], {}).get("type") == "meta"
         placed = None if meta or achievement["id"] in PUBLIC else place(achievement)
         if placed:
-            # A completed journal entry is the finish, wherever its name led.
-            done = re.match(r"Journal:.*\sCompleted?\s*$", plain(achievement["description"]))
-            result[str(achievement["id"])] = [placed[0], 1] if done else placed
+            # A completed journal entry, or one named like the achievement, is the finish, wherever its
+            # name led.
+            journal = re.match(r"Journal:\s*(.+?)(\s+Completed?)?[\s.]*$", plain(achievement["description"]))
+            done = journal and (journal.group(2) or key(journal.group(1)) == key(achievement["name"]))
+            result[str(achievement["id"])] = [placed[0], 1] if done or achievement["id"] in FINISH_IDS else placed
     return result
 
 
