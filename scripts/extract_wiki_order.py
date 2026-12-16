@@ -108,6 +108,7 @@ def mentions(name, text):
 FINISH = (
     re.compile(r"^Complete the (?:story chapter|story mission|mission) (.+?)(?: in Living World [^.]*)?\.$"),
     re.compile(r'^(?:Complete|Attend) (?:the )?"?(.+?)"? story instance\.$'),
+    re.compile(r"^Complete the (.+?) vision\.$"),
 )
 
 
@@ -172,7 +173,7 @@ def instances(rows, achievements, quests, stories, links):
         # A second quest named in passing, however short, means it isn't tied to one.
         name = found.pop()
         rest = requirement.replace(name, "")
-        if any(re.search(r"(?<!\w)%s(?!\w)" % re.escape(other), rest) for other in candidates - {name}):
+        if any(re.search(r"(?<!\w)%s(?!\w)" % re.escape(other), rest) for other in set(names.values()) - {name}):
             return None
         return [name, attend]
 
