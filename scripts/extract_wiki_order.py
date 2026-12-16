@@ -182,7 +182,9 @@ def instances(rows, achievements, quests, stories, links):
         meta = "CategoryDisplay" in achievement.get("flags", []) or rows.get(achievement["id"], {}).get("type") == "meta"
         placed = None if meta else place(achievement)
         if placed:
-            result[str(achievement["id"])] = placed
+            # A completed journal entry is the finish, wherever its name led.
+            done = re.match(r"Journal:.*\sCompleted?\s*$", plain(achievement["description"]))
+            result[str(achievement["id"])] = [placed[0], 1] if done else placed
     return result
 
 
