@@ -128,8 +128,8 @@ PUBLIC = {
 # Playing the instance through always awards these, but the requirement's wording doesn't say so. Read one
 # by one; anything with a condition, a count, a choice or an optional step stays off the list.
 FINISH_IDS = {
-    # Living World Season 1 story missions, and their Visions of the Past replays
-    539, 540, 541, 542, 543, 569, 663, 664, 666, 688, 815, 1100, 1131, 1345, 1508, 1510, 5183, 5232, 5238,
+    # Living World Season 1 story missions. Their Visions of the Past replays need a memento found first.
+    539, 540, 541, 542, 543, 569, 663, 664, 666, 688, 815, 1100, 1131, 1345, 1508, 1510,
 }
 
 
