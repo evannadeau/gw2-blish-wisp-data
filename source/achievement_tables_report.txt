@@ -699,7 +699,7 @@ rebuilt	5297 Cache Hunter	10 cell carried (wiki lookup), 30 cell same
 kept	5284 Stormcaller Armsmaster	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
 rebuilt	5325 Tengu Weapon Etchings	17 cell carried (wiki lookup), 51 cell same
 kept	3548 Into the Mind of Madness	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
-rebuilt	3498 Risen Research	35 cell same, 7 cell text extended
+kept	3498 Risen Research	text rewritten since the snapshot
 kept	3520 Storyteller: Abaddon	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
 kept	3518 Storyteller: Balthazar	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
 kept	3542 Storyteller: Dwayna	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data

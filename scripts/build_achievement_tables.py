@@ -602,6 +602,8 @@ def merge_cell(old, source, meta, counts):
     elif kind == LINK:
         if new["TypeDiscriminator"] != LINK or not same_link(new["TypeValue"]["Link"], value["Link"]):
             raise Reject("link differs")
+        counts["cell same"] += 1
+        return old
     elif kind == STRING:
         text = value["Text"]
         if cell_words(new) != cell_words(old) or not hrefs(text) <= hrefs(source):
@@ -610,7 +612,7 @@ def merge_cell(old, source, meta, counts):
             if new["TypeDiscriminator"] == EMPTY:
                 raise Reject("text lost")
             # The wiki may have added to the text since the snapshot, never taken from it.
-            if collections.Counter(cell_words(old)) - collections.Counter(words(source)):
+            if collections.Counter(cell_words(old)) - collections.Counter(cell_words(new)):
                 raise Reject("text rewritten since the snapshot")
             if not hrefs(text) <= hrefs(source):
                 raise Reject("a link in the text is gone")

@@ -90,6 +90,11 @@ class Merging(unittest.TestCase):
         with self.assertRaises(t.Reject):
             merge(old_cell(t.STRING, Text="Near the lake, behind the tree.\n"), "Near the lake.")
 
+    def test_text_the_parser_would_drop_counts_as_lost(self):
+        old = old_cell(t.STRING, Text="Day 1: first.")
+        with self.assertRaises(t.Reject):
+            merge(old, "''Day 1: first.''\n''Second.''")
+
     def test_an_empty_cell_may_gain_content(self):
         self.assertEqual(merge(old_cell(t.EMPTY), "New words")["TypeDiscriminator"], t.STRING)
 
