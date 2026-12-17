@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Regenerate data/wiki_order.json and data/story_instances.json from Guild Wars 2 Wiki Special:Export files.
 
-Usage: python3 scripts/extract_wiki_order.py EXPORT.xml [EXPORT.xml ...]
+Usage: python3 scripts/extract_wiki_order.py [EXPORT.xml ...]
+With no files, reads every source/wiki/*.xml.
 
 Export the "... (achievements)" category pages. The output covers exactly the pages in the files
 given, so pass every export in one run. A page given twice is taken from the later file.
@@ -25,6 +26,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
+WIKI = DATA.parent / "source" / "wiki"
 OUTPUT = DATA / "wiki_order.json"
 INSTANCES = DATA / "story_instances.json"
 ITEMS = DATA / "story_instance_items.json"
@@ -279,6 +281,7 @@ def fetch_achievements():
 
 
 def main(paths):
+    paths = paths or sorted(str(path) for path in WIKI.glob("*.xml"))
     if not paths:
         sys.exit(__doc__)
     pages = read_pages(paths)

@@ -194379,7 +194379,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Talk to \u003Ca href=\u0022/wiki/Caretaker_Laamaa\u0022 title=\u0022Caretaker Laamaa\u0022\u003ECaretaker Laamaa\u003C/a\u003E inside a quaggan home in \u003Ca href=\u0022/wiki/Moshpoipoi\u0022 title=\u0022Moshpoipoi\u0022\u003EMoshpoipoi\u003C/a\u003E.\n"
+            "Text": "Talk to \u003Ca href=\u0022/wiki/Caretaker_Laamaa\u0022 title=\u0022Caretaker Laamaa\u0022\u003ECaretaker Laamaa\u003C/a\u003E inside a quaggan home, underwater in \u003Ca href=\u0022/wiki/Moshpoipoi\u0022 title=\u0022Moshpoipoi\u0022\u003EMoshpoipoi\u003C/a\u003E.\n"
           }
         }
       ],
@@ -194410,7 +194410,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Participate in \u003Ca href=\u0022/wiki/Help_the_Moshpoipoi_village_guards_defend_against_icebrood\u0022 title=\u0022Help the Moshpoipoi village guards defend against icebrood\u0022\u003EHelp the Moshpoipoi village guards defend against icebrood\u003C/a\u003E or \u003Ca href=\u0022/wiki/Help_the_quaggans_retake_Moshpoipoi_from_the_icebrood\u0022 title=\u0022Help the quaggans retake Moshpoipoi from the icebrood\u0022\u003EHelp the quaggans retake Moshpoipoi from the icebrood\u003C/a\u003E at \u003Ca href=\u0022/wiki/Moshpoipoi\u0022 title=\u0022Moshpoipoi\u0022\u003EMoshpoipoi\u003C/a\u003E.\n"
+            "Text": "Participate in \u003Ca href=\u0022/wiki/Help_the_Moshpoipoi_village_guards_defend_against_icebrood\u0022 title=\u0022Help the Moshpoipoi village guards defend against icebrood\u0022\u003EHelp the Moshpoipoi village guards defend against icebrood\u003C/a\u003E or \u003Ca href=\u0022/wiki/Help_the_quaggans_retake_Moshpoipoi_from_the_icebrood\u0022 title=\u0022Help the quaggans retake Moshpoipoi from the icebrood\u0022\u003EHelp the quaggans retake Moshpoipoi from the icebrood\u003C/a\u003E, underwater at \u003Ca href=\u0022/wiki/Moshpoipoi\u0022 title=\u0022Moshpoipoi\u0022\u003EMoshpoipoi\u003C/a\u003E. Note you must talk to Laamaa before this event (and after - see next step).\n"
           }
         }
       ],
@@ -194693,7 +194693,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Earn silver or better at Sibaha\u0027s \u003Ca href=\u0022/wiki/Advanced_Skimmer_Course\u0022 title=\u0022Advanced Skimmer Course\u0022\u003EAdvanced Skimmer Course\u003C/a\u003E adventure.\n"
+            "Text": "Earn silver or better at Sibaha\u0027s \u003Ca href=\u0022/wiki/Advanced_Skimmer_Course\u0022 title=\u0022Advanced Skimmer Course\u0022\u003EAdvanced Skimmer Course\u003C/a\u003E adventure. There does not appear to be an achievement completion message after this final step. Check the Path of Fire Mastery to confirm that Skimming the Depths Training is now available. Note if you fail to achieve Silver (eg collect Bronze rewards instead), changing maps before trying again seems to work.\n"
           }
         }
       ]
@@ -212363,7 +212363,7 @@
           "TypeDiscriminator": 3,
           "TypeValue": {
             "Link": "/wiki/Leech_(item)",
-            "Text": "Leech (item)"
+            "Text": "Leech_(item)"
           }
         },
         {
@@ -220971,7 +220971,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Located on the ruins overlooking the nearby \u003Ca href=\u0022/wiki/Hero_point\u0022 title=\u0022Hero point\u0022\u003Ehero point\u003C/a\u003E, west of the vista. The left island south of the \u003Ca href=\u0022/wiki/Whispering_Grottos\u0022 title=\u0022Whispering Grottos\u0022\u003EWhispering Grottos\u003C/a\u003E.\n"
+            "Text": "Located on the ruins overlooking the nearby \u003Ca href=\u0022/wiki/Hero_point\u0022 title=\u0022hero point\u0022\u003Ehero point\u003C/a\u003E, west of the vista, above and east of the cliff top. The left island south of the \u003Ca href=\u0022/wiki/Whispering_Grottos\u0022 title=\u0022Whispering Grottos\u0022\u003EWhispering Grottos\u003C/a\u003E.\n"
           }
         }
       ]
@@ -276179,8 +276179,10 @@
           }
         },
         {
-          "TypeDiscriminator": 6,
-          "TypeValue": {}
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "To the right after entering the cave containing Fertile Soil where a Primordial Orchid is planted.\n"
+          }
         }
       ],
       [
@@ -276203,8 +276205,10 @@
           }
         },
         {
-          "TypeDiscriminator": 6,
-          "TypeValue": {}
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "The cave entrance is located near an Oakheart\u0027s Essence.\n"
+          }
         }
       ],
       [
@@ -285134,8 +285138,10 @@
           }
         },
         {
-          "TypeDiscriminator": 6,
-          "TypeValue": {}
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Csmall\u003Epossible spawn locations:\u003C/small\u003E\u003Cbr\u003E\n2.1.\u003Ca href=\u0022/wiki/File:Halod%27s_Horn_location.jpeg\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Halod\u0026#x27;s Horn location.jpeg\u0022 src=\u0022/images/Halod%27s_Horn_location.jpeg\u0022\u003E\u003C/a\u003E\u003Cbr\u003E\n2.2.\u003Ca href=\u0022/wiki/File:Helod%27s_Horn_location_2.jpg\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Helod\u0026#x27;s Horn location 2.jpg\u0022 src=\u0022/images/Helod%27s_Horn_location_2.jpg\u0022\u003E\u003C/a\u003E\u003Cbr\u003E\n3.3.\u003Ca href=\u0022/wiki/File:Helod%27s_Horn_location_3.jpeg\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Helod\u0026#x27;s Horn location 3.jpeg\u0022 src=\u0022/images/Helod%27s_Horn_location_3.jpeg\u0022\u003E\u003C/a\u003E\u003Cbr\u003E\n"
+          }
         },
         {
           "TypeDiscriminator": 5,
@@ -285164,8 +285170,10 @@
           }
         },
         {
-          "TypeDiscriminator": 6,
-          "TypeValue": {}
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Csmall\u003Epossible spawn locations:\u003C/small\u003E\u003Cbr\u003E\n3.1.\u003Ca href=\u0022/wiki/File:Corina%27s_Battle_Staff_Location.jpg\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Corina\u0026#x27;s Battle Staff Location.jpg\u0022 src=\u0022/images/Corina%27s_Battle_Staff_Location.jpg\u0022\u003E\u003C/a\u003E\u003Cbr\u003E\n3.2.\u003Ca href=\u0022/wiki/File:Corina%27s_Battle_Staff_Location_2.jpg\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Corina\u0026#x27;s Battle Staff Location 2.jpg\u0022 src=\u0022/images/Corina%27s_Battle_Staff_Location_2.jpg\u0022\u003E\u003C/a\u003E\u003Cbr\u003E\n3.3.\u003Ca href=\u0022/wiki/File:Corina%27s_Battle_Staff_Location_3.png\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Corina\u0026#x27;s Battle Staff Location 3.png\u0022 src=\u0022/images/Corina%27s_Battle_Staff_Location_3.png\u0022\u003E\u003C/a\u003E\u003Cbr\u003E\n"
+          }
         },
         {
           "TypeDiscriminator": 5,
@@ -290812,7 +290820,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Found in a storage room just west of \u003Ca href=\u0022/wiki/Harvest_Den_Waypoint\u0022 class=\u0022mw-redirect\u0022 title=\u0022Harvest Den Waypoint\u0022\u003EHarvest Den Waypoint\u003C/a\u003E, on the river level.\n"
+            "Text": "Found in a storage room just west of \u003Ca href=\u0022/wiki/Harvest_Den_Waypoint\u0022 title=\u0022Harvest Den Waypoint\u0022\u003EHarvest Den Waypoint\u003C/a\u003E, on the river level. Unlocks the next 6 steps (#6-11).\n"
           }
         }
       ],
@@ -404923,8 +404931,10 @@
           }
         },
         {
-          "TypeDiscriminator": 6,
-          "TypeValue": {}
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "On a bench in the lodge, behind the big dining table.\n"
+          }
         }
       ],
       [
@@ -413444,7 +413454,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Day 1: My comrades have been caging Risen that lurk on the beaches. They\u0027re trying to befriend them, but I don\u0027t agree with their methods."
+            "Text": "Neither caging what you\u0027re studying nor attempting to befriend what you\u0027ve caged will end in success. I can show them there\u0027s another way. These Risen are not animals. I\u0027m convinced we can reach them."
           }
         },
         {
@@ -413482,7 +413492,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Day 2: I can no longer take part in capturing these creatures. I need to learn more about their natural state. I plan to go deeper into the island."
+            "Text": "Dahlia doesn\u0027t want me to go. She doesn\u0027t feel as connected to them as I do. We could so easily have become like them. Fortunately, we had the Pale Tree."
           }
         },
         {
@@ -413520,7 +413530,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Day 3: Our Mother Tree strengthened sylvari willpower so we could refuse Mordremoth\u0027s corruption. I wonder, as I watch these wretched Risen, if they could get theirs back."
+            "Text": "I\u0027m not optimistic. They don\u0027t recognize words, much less reason. I haven\u0027t given up hope. There are those who have retained some intelligence. Perhaps that\u0027s where I should start."
           }
         },
         {
@@ -413558,7 +413568,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Day 4: I\u0027ve stumbled across what appear to be their leaders. The winged ones have a strange effect on the rest. They make the others more...alert?"
+            "Text": "It\u0027s as if they\u0027re sharing their intellect? It\u0027s hard to describe. They become a  more cohesive unit when the winged ones are around. It\u0027s akin to the pack behavior of fern hounds."
           }
         },
         {
@@ -413596,7 +413606,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Day 5: I\u0027ve travaled farther inland. The architecture here is far more grandiose. It\u0027s truly a sight to behold. I\u0027m amazed that the rise of Orr didn\u0027t completely reduce those monuments to rubble."
+            "Text": "I\u0027ve seen rope bridges near waterfalls. They surely would have rotted under the sea. Could they be a more recent addition to the landscape?"
           }
         },
         {
@@ -413634,7 +413644,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Day 6: I barely made it out alive. I approached one of the winged Risen, hoping to speak to it, but the herd came charging at me. I fled as if my life depended on it. I messed everything up."
+            "Text": "I\u0027ve lost my bearings and have no idea how to get back. I\u0027ll hunker down under this wreckage for the night, but I\u0027m missing my Dahlia. I can\u0027t wait to get home so she can scold me."
           }
         },
         {
@@ -413672,7 +413682,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "Day 7: What a naive fool I\u0027ve been. I\u0027m walking in circles now. I find myself back at the spot where I spent the night. My wound is throbbing. I\u0027ll stay here one more night\u0027 to heal, then I\u0027ll try again."
+            "Text": "My little haven is surrounded by crumbling statues. There are no Risen in sight. Natural heat comes up through the ground, keeping me warm through the night."
           }
         },
         {
@@ -501153,7 +501163,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "On floating rocks south of the island.\n"
+            "Text": "On floating rocks south of the island. Take the updraft chain that starts above the north island of Rata Novus Promenade to get up to the point of interest.\n"
           }
         }
       ],
@@ -504150,7 +504160,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "The crates are on the second floor of the research facility, inside the building. Pick up the crate near the debris on the ground near the consoles. Drop it on the other side of the consoles where a crate is missing.\n"
+            "Text": "The crates are on the second floor of the research facility, inside the building. Pick up the crate near the debris on the ground near the consoles. Drop it on the other side of the consoles where a crate is missing. You must be right up against the console when you drop the crate.\n"
           }
         }
       ],
@@ -529600,7 +529610,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "In \u003Ca href=\u0022/wiki/Fort_Marriner_(Memory_of_Old_Lion%27s_Arch)\u0022 title=\u0022Fort Marriner (Memory of Old Lion\u0026#39;s Arch)\u0022\u003EFort Marriner\u003C/a\u003E during \u003Ci\u003EAether Escape\u003C/i\u003E, the second story instance of Connecting the Pieces. \u003Ca href=\u0022/wiki/Fancy_Letter\u0022 title=\u0022Fancy Letter\u0022\u003EFancy Letter\u003C/a\u003E is on the roof of the prison tower where \u003Ca href=\u0022/wiki/Canach\u0022 title=\u0022Canach\u0022\u003ECanach\u003C/a\u003E is being held, behind \u003Ca href=\u0022/wiki/Sheriff_Siriam\u0022 title=\u0022Sheriff Siriam\u0022\u003ESheriff Siriam\u003C/a\u003E.\n"
+            "Text": "In \u003Ca href=\u0022/wiki/Fort_Marriner_(Memory_of_Old_Lion%27s_Arch)\u0022 title=\u0022Fort Marriner (Memory of Old Lion\u0026#x27;s Arch)\u0022\u003EFort Marriner\u003C/a\u003E during \u003Ci\u003EAether Escape\u003C/i\u003E, the second story instance of Connecting the Pieces. \u003Ca href=\u0022/wiki/Fancy_Letter\u0022 title=\u0022Fancy Letter\u0022\u003EFancy Letter\u003C/a\u003E is on the roof of the prison tower where \u003Ca href=\u0022/wiki/Canach\u0022 title=\u0022Canach\u0022\u003ECanach\u003C/a\u003E is being held. Enter through the door behind \u003Ca href=\u0022/wiki/Sheriff_Siriam\u0022 title=\u0022Sheriff Siriam\u0022\u003ESheriff Siriam\u003C/a\u003E and go up the interior stairs.\n"
           }
         }
       ],
@@ -545857,7 +545867,7 @@
         {
           "TypeDiscriminator": 5,
           "TypeValue": {
-            "Text": "From milestone 3, go west and jump to the pedestal cave like normally for the puzzle, then jump \u0026amp; glide if you need to from one arch to another. The badge is near the end of the arches and slightly above on your right, directly across from the Velocity Elixir which you don\u0027t normally reach on the ledge to the left. Use your springer to reach it.\n"
+            "Text": "From milestone 3, go west and jump to the pedestal cave like normally for the puzzle, then jump \u0026 glide if you need to from one arch to another (note: these arches are carved, not the natural arches). The badge is near the end of the arches and slightly above on your right, directly across from the Velocity Elixir which you don\u0027t normally reach on the ledge to the left. Use your springer to reach it.\n"
           }
         }
       ],
@@ -585641,6 +585651,5455 @@
           "TypeDiscriminator": 5,
           "TypeValue": {
             "Text": "Located north of the northern camp in either alpine borderlands, bow to the ghostly wolf.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Paratrooper",
+    "Id": 5474,
+    "Link": "/wiki/Paratrooper",
+    "ColumnNames": [
+      "Step",
+      "Hint",
+      "Closest waypoint or point of interest",
+      "Note"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak to Elizia Skysight in Umbral Grotto.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Base_Camp_Waypoint",
+            "Text": "Base Camp Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located north east of the bridge.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Airdrop anywhere over Drizzlewood Coast.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Tower Bibliophile",
+    "Id": 8062,
+    "Link": "/wiki/Tower_Bibliophile",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Name",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find the letter to \u003Ca href=\u0022/wiki/Livia\u0022 title=\u0022Livia\u0022\u003ELivia\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Note_(Sovereign_of_Nayos)#1",
+            "Text": "Note (Sovereign of Nayos)"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Southeast of \u003Ca href=\u0022/wiki/The_Wizard%27s_Court\u0022 title=\u0022The Wizard\u0026#x27;s Court\u0022\u003EThe Wizard\u0027s Court\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found immediately up the stairs before the peace council, in the room to the right with \u003Ca href=\u0022/wiki/Lyhr\u0022 title=\u0022Lyhr\u0022\u003ELyhr\u003C/a\u003E. The Note is on the desk inside.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find the note to \u003Ca href=\u0022/wiki/Isgarren\u0022 title=\u0022Isgarren\u0022\u003EIsgarren\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Note_(Sovereign_of_Nayos)#2",
+            "Text": "Note (Sovereign of Nayos)"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Isgarren%27s_Quarters",
+            "Text": "Isgarren\u0027s Quarters"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Isgarren\u0027s room is to the southwest on the level where \u003Ca href=\u0022/wiki/Narcisse\u0022 title=\u0022Narcisse\u0022\u003ENarcisse\u003C/a\u003E is standing, past Dagda\u0027s Quarters. The Note is on a desk to the left.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find \u003Ca href=\u0022/wiki/Waiting_Sorrow\u0022 title=\u0022Waiting Sorrow\u0022\u003EWaiting Sorrow\u003C/a\u003E\u0027s Journal.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Journal_(Sovereign_of_Nayos)",
+            "Text": "Journal (Sovereign of Nayos)"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Dagda%27s_Quarters",
+            "Text": "Dagda\u0027s Quarters"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Dagda\u0027s room is also to the southwest where Narcisse is standing, before Isgarren\u0027s Quarters. The Journal is on the bedside table inside.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find \u003Ca href=\u0022/wiki/Lyhr\u0022 title=\u0022Lyhr\u0022\u003ELyhr\u003C/a\u003E\u0027s note.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Note_(Sovereign_of_Nayos)#3",
+            "Text": "Note (Sovereign of Nayos)"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Lyhr%27s_Quarters",
+            "Text": "Lyhr\u0027s Quarters"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Lyhr\u0027s room is to the southeast with a forge inside, before reaching \u003Ca href=\u0022/wiki/Zojja\u0022 title=\u0022Zojja\u0022\u003EZojja\u003C/a\u003E. The Note is on the desk to the right.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Mists Research: Strife Unending",
+    "Id": 9244,
+    "Link": "/wiki/Mists_Research:_Strife_Unending",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Check in with \u003Ca href=\u0022/wiki/Dugan\u0022 title=\u0022Dugan\u0022\u003EDugan\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Can be found in the spawn area of any team in \u003Ca href=\u0022/wiki/World_vs._World\u0022 title=\u0022World vs. World\u0022\u003EWorld vs. World\u003C/a\u003E maps (except \u003Ca href=\u0022/wiki/Edge_of_the_Mists\u0022 title=\u0022Edge of the Mists\u0022\u003EEdge of the Mists\u003C/a\u003E). Requires the \u003Ca href=\u0022/wiki/Mists_Research\u0022 title=\u0022Mists Research\u0022\u003EMists Research\u003C/a\u003E achievement.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "After equipping a \u003Ca href=\u0022/wiki/Mistwalker_Infusion\u0022 title=\u0022Mistwalker Infusion\u0022\u003EMistwalker Infusion\u003C/a\u003E, kill 100 enemy players.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "The infusion can either be bought on the trading post, or purchased from Dugan. Note that the kill count is preserved, even if using the same infusion across multiple characters. Track by the \u003Ca href=\u0022/wiki/Mists_Research:_Strife_Unending_(effect)\u0022 title=\u0022Mists Research: Strife Unending (effect)\u0022\u003EMists Research: Strife Unending (effect)\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find the warclaw tamer in \u003Ca href=\u0022/wiki/Zraith%27s_Beacon\u0022 title=\u0022Zraith\u0026#x27;s Beacon\u0022\u003EZraith\u0027s Beacon\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Phongluamthan_the_Tamer\u0022 title=\u0022Phongluamthan the Tamer\u0022\u003EPhongluamthan the Tamer\u003C/a\u003E and his two warclaws can be found in an area nearby but under the end of the jumping puzzle, near the Orichalcum Ore node.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Capture the \u003Ca href=\u0022/wiki/Forge_(point_of_interest)\u0022 title=\u0022Forge (point of interest)\u0022\u003Eforge\u003C/a\u003E in the \u003Ca href=\u0022/wiki/Edge_of_the_Mists\u0022 title=\u0022Edge of the Mists\u0022\u003EEdge of the Mists\u003C/a\u003E and talk to the smith there.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Talk to \u003Ca href=\u0022/wiki/Champion_Norn_Smith\u0022 title=\u0022Champion Norn Smith\u0022\u003EChampion Norn Smith\u003C/a\u003E at the \u003Ca href=\u0022/wiki/Forge_(area)\u0022 title=\u0022Forge (area)\u0022\u003EForge\u003C/a\u003E (EotM blue side, Frostreach Region)\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Capture and commune with the \u003Ca href=\u0022/wiki/Altar_(object)\u0022 title=\u0022Altar (object)\u0022\u003Ealtar\u003C/a\u003E in the Edge of the Mists.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Interact with \u003Ca href=\u0022/wiki/Altar_(object)\u0022 title=\u0022Altar (object)\u0022\u003EAltar (object)\u003C/a\u003E (EotM green side, Overgrowth Region)\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Capture the \u003Ca href=\u0022/wiki/Workshop_(area)\u0022 title=\u0022Workshop (area)\u0022\u003Eworkshop\u003C/a\u003E in the Edge of the Mists and talk to the mechanic there.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Talk to \u003Ca href=\u0022/wiki/Champion_Charr_Mechanic\u0022 title=\u0022Champion Charr Mechanic\u0022\u003EChampion Charr Mechanic\u003C/a\u003E at the \u003Ca href=\u0022/wiki/Workshop_(area)\u0022 title=\u0022Workshop (area)\u0022\u003EWorkshop\u003C/a\u003E (EotM red side, Badlands Region)\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Capture the \u003Ca href=\u0022/wiki/Keep\u0022 title=\u0022keep\u0022\u003Ekeep\u003C/a\u003E of an enemy team in \u003Ca href=\u0022/wiki/Eternal_Battlegrounds\u0022 title=\u0022Eternal Battlegrounds\u0022\u003EEternal Battlegrounds\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "The \u003Ca href=\u0022/wiki/Warclaw_Spirit\u0022 title=\u0022Warclaw Spirit\u0022\u003EWarclaw Spirit\u003C/a\u003E will spawn by the lord\u0027s rooms upon capture. (enemy team EBG keeps only)\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Capture \u003Ca href=\u0022/wiki/Askalion_Hills\u0022 title=\u0022Askalion Hills\u0022\u003EAskalion Hills\u003C/a\u003E in \u003Ca href=\u0022/wiki/Alpine_Borderlands\u0022 title=\u0022Alpine Borderlands\u0022\u003EAlpine Borderlands\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "East side of \u003Ca href=\u0022/wiki/Blue_Alpine_Borderlands\u0022 title=\u0022Blue Alpine Borderlands\u0022\u003EBlue Alpine Borderlands\u003C/a\u003E. Warclaw outside the lord\u0027s room (BBL Hills)\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Capture \u003Ca href=\u0022/wiki/Dreadfall_Bay\u0022 title=\u0022Dreadfall Bay\u0022\u003EDreadfall Bay\u003C/a\u003E in \u003Ca href=\u0022/wiki/Alpine_Borderlands\u0022 title=\u0022Alpine Borderlands\u0022\u003EAlpine Borderlands\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "West side of \u003Ca href=\u0022/wiki/Green_Alpine_Borderlands\u0022 title=\u0022Green Alpine Borderlands\u0022\u003EGreen Alpine Borderlands\u003C/a\u003E. Warclaw Spirit will spawn outside  the lord\u0027s room right next to the stairs.  (GBL Bay)\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 10
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Capture \u003Ca href=\u0022/wiki/Stoic_Rampart\u0022 title=\u0022Stoic Rampart\u0022\u003EStoic Rampart\u003C/a\u003E in \u003Ca href=\u0022/wiki/Desert_Borderlands\u0022 title=\u0022Desert Borderlands\u0022\u003EDesert Borderlands\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Warclaw West side of the lords area. (RBL Earth Keep)\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 11
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Return to Dugan.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Requires all previous steps to be completed.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "An Imperial Inquiry",
+    "Id": 9250,
+    "Link": "/wiki/An_Imperial_Inquiry",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Read the mail from Kestrel Choole\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Meet with \u003Ca href=\u0022/wiki/Kestrel_Choole\u0022 title=\u0022Kestrel Choole\u0022\u003EKestrel Choole\u003C/a\u003E on the cliffs near the \u003Ca href=\u0022/wiki/Dark_Leviathan_Waypoint\u0022 title=\u0022Dark Leviathan Waypoint\u0022\u003EDark Leviathan\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_2_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_2_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "3a\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak with the \u003Ca href=\u0022/wiki/Drunk_Contact\u0022 title=\u0022Drunk Contact\u0022\u003Econtact\u003C/a\u003E at \u003Ca href=\u0022/wiki/Breezy_Cay\u0022 title=\u0022Breezy Cay\u0022\u003EPub Canach\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_3_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_3a_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "3b\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Buy and serve a \u003Ca href=\u0022/wiki/Drinks\u0022 title=\u0022Drinks\u0022\u003Edrink\u003C/a\u003E to the contact\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_3b_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_3b_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "3c\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Buy and serve another drink to the contact\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "3d\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u0022Serve\u0022 one last drink to the contact. Throw drink at \u0027Drunk Contact\u0027\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "4a\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak with the freebooter near the entry to \u003Ca href=\u0022/wiki/The_%27Booter%27s_Path\u0022 title=\u0022The \u0026#x27;Booter\u0026#x27;s Path\u0022\u003EThe \u0027Booter\u0027s Path\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_4_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_4_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "4b\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Move the final \u003Ca href=\u0022/wiki/Pirate_Clothes_Crate\u0022 title=\u0022Pirate Clothes Crate\u0022\u003Ecrate\u003C/a\u003E for \u003Ca href=\u0022/wiki/Freebooter_Creig\u0022 title=\u0022Freebooter Creig\u0022\u003EFreebooter Creig\u003C/a\u003E. In Water.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_4b_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_4b_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Return to Kestrel Choole near the Dark Leviathan\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_2_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_2_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "6a\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak with Choole\u0027s Astral Ward contact at \u003Ca href=\u0022/wiki/Untamed_Crags\u0022 title=\u0022Untamed Crags\u0022\u003Ethe hunter\u0027s camp\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6a_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6a_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "6b\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Try to get comms reception near the \u003Ca href=\u0022/wiki/Choya_Conclave\u0022 title=\u0022Choya Conclave\u0022\u003EChoya Conclave\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6b_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6b_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "6c\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Try to get comms reception overlooking a precipice that cascades with tranquil waters\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6c_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6c_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "6d\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Try to get comms reception north of a peaceful glen\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6d_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6d_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "7a\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Locate the Inquest rendezvous spot overlooking the \u003Ca href=\u0022/wiki/Command_Complex\u0022 title=\u0022Command Complex\u0022\u003Ecommand complex\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_7_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_7_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "7b\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Bury the body and listen to \u003Ca href=\u0022/wiki/Inquest_Webbi\u0022 title=\u0022Inquest Webbi\u0022\u003EWebbi\u0027s\u003C/a\u003E intel\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Return to Kestrel Choole at the hunter\u0027s camp\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6a_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_6a_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak to Choole\u0027s contact at the \u003Ca href=\u0022/wiki/Alliance_Expedition_Camp\u0022 title=\u0022Alliance Expedition Camp\u0022\u003Ealliance camp\u003C/a\u003E in \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest\u0022 title=\u0022Pilgrim\u0026#x27;s Rest\u0022\u003EPilgrim\u0027s Rest\u003C/a\u003E\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_9_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_9_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 10
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Investigate \u003Ca href=\u0022/wiki/Mi-Sun\u0022 title=\u0022Mi-Sun\u0022\u003EMi-Sun\u0027s\u003C/a\u003E last known location near \u003Ca href=\u0022/wiki/Deepwood_Outpost\u0022 title=\u0022Deepwood Outpost\u0022\u003EDeepwood Outpost\u003C/a\u003E to the north\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_10_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:An_Imperial_Inquiry_10_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 11
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Apprehend Mi-Sun!\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 12
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Close the case with Kestrel Choole\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Alliance Supporter",
+    "Id": 9268,
+    "Link": "/wiki/Alliance_Supporter",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Investigate reports of a strange seer artifact in \u003Ca href=\u0022/wiki/The_Deepwood\u0022 title=\u0022the Deepwood\u0022\u003Ethe Deepwood\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_1_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Walk next to the artifact at \u003Ca href=\u0022/wiki/Whispering_Artifact\u0022 title=\u0022Whispering Artifact\u0022\u003EWhispering Artifact\u003C/a\u003E in \u003Ca href=\u0022/wiki/The_Deepwood\u0022 title=\u0022the Deepwood\u0022\u003Ethe Deepwood\u003C/a\u003E. Participation in the associated event is not necessary.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Locate the ruins of the \u003Ca href=\u0022/wiki/Sanctum_of_the_Divine\u0022 title=\u0022Sanctum of the Divine\u0022\u003ESanctum of the Divine\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_2_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Enter the \u003Ca href=\u0022/wiki/Sanctum_of_the_Divine\u0022 title=\u0022Sanctum of the Divine\u0022\u003ESanctum of the Divine\u003C/a\u003E near \u003Ca href=\u0022/wiki/Dome_of_the_Indelible_Word\u0022 title=\u0022Dome of the Indelible Word\u0022\u003EDome of the Indelible Word\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the alliance secure the seer chambers in the \u003Ca href=\u0022/wiki/Temple_of_Abnegation\u0022 title=\u0022Temple of Abnegation\u0022\u003ETemple of Abnegation\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_3_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete any event of \u003Ca href=\u0022/wiki/The_Temple_of_Abnegation\u0022 title=\u0022the Temple of Abnegation\u0022\u003Ethe Temple of Abnegation\u003C/a\u003E \u003Ca href=\u0022/wiki/Meta_event\u0022 title=\u0022meta event\u0022\u003Emeta event\u003C/a\u003E starting at \u003Ca href=\u0022/wiki/Temple_of_Abnegation_Waypoint\u0022 title=\u0022Temple of Abnegation Waypoint\u0022\u003ETemple of Abnegation Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete tasks for \u003Ca href=\u0022/wiki/Steward_Brizio\u0022 title=\u0022Steward Brizio\u0022\u003ESteward Brizio\u003C/a\u003E in the forge on \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_4_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Do tasks for the renown heart \u003Ca href=\u0022/wiki/Assist_the_Stewards_of_Galdra_around_the_forge\u0022 title=\u0022Assist the Stewards of Galdra around the forge\u0022\u003EAssist the Stewards of Galdra around the forge\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help repair the seer pipes in \u003Ca href=\u0022/wiki/Ley-Drowned_Quarry\u0022 title=\u0022Ley-Drowned Quarry\u0022\u003ELey-Drowned Quarry\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_5_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Instead of looking for seer pipes, complete the event \u003Ca href=\u0022/wiki/Restore_the_ley_lines_around_the_quarry\u0022 title=\u0022Restore the ley lines around the quarry\u0022\u003ERestore the ley lines around the quarry\u003C/a\u003E near \u003Ca href=\u0022/wiki/Eternity%27s_Garden_Insight:_Ley-Drowned_Quarry\u0022 title=\u0022Eternity\u0026#x27;s Garden Insight: Ley-Drowned Quarry\u0022\u003EEternity\u0027s Garden Insight: Ley-Drowned Quarry\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help \u003Ca href=\u0022/wiki/Researcher_Daniella\u0022 title=\u0022Researcher Daniella\u0022\u003EResearcher Daniella\u003C/a\u003E gather ritual gear in \u003Ca href=\u0022/wiki/Venomgrove_Observatory\u0022 title=\u0022Venomgrove Observatory\u0022\u003EVenomgrove Observatory\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_6_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Clear_the_vines_and_collect_items_for_Daniella%27s_risky_ritual\u0022 title=\u0022Clear the vines and collect items for Daniella\u0026#x27;s risky ritual\u0022\u003EClear the vines and collect items for Daniella\u0027s risky ritual\u003C/a\u003E near \u003Ca href=\u0022/wiki/Raul%27s_Watch\u0022 title=\u0022Raul\u0026#x27;s Watch\u0022\u003ERaul\u0027s Watch\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Conduct a hands-on field study of one of the ley-spotted moths in \u003Ca href=\u0022/wiki/The_Mothmarsh\u0022 title=\u0022the Mothmarsh\u0022\u003Ethe Mothmarsh\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_7_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find a specific \u003Ca href=\u0022/wiki/Ley-Spotted_Moth\u0022 title=\u0022Ley-Spotted Moth\u0022\u003ELey-Spotted Moth\u003C/a\u003E in \u003Ca href=\u0022/wiki/The_Mothmarsh\u0022 title=\u0022the Mothmarsh\u0022\u003Ethe Mothmarsh\u003C/a\u003E and use the granted \u003Ca href=\u0022/wiki/Special_action_skill\u0022 title=\u0022special action skill\u0022\u003Especial action skill\u003C/a\u003E \u003Ca href=\u0022/wiki/Pet_Scratch\u0022 title=\u0022Pet Scratch\u0022\u003EPet Scratch\u003C/a\u003E to pet it. The moth is found directly south of \u003Ca href=\u0022/wiki/Aperture_Falls\u0022 title=\u0022Aperture Falls\u0022\u003EAperture Falls\u003C/a\u003E. This special action only appears when the \u003Ca href=\u0022/wiki/Achievement_Eligibility:_Alliance_Supporter\u0022 title=\u0022Achievement Eligibility: Alliance Supporter\u0022\u003EAchievement Eligibility: Alliance Supporter\u003C/a\u003E is present. You need to be very close to the moth for the Pet to work properly.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Assist the Priory with their efforts near \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest\u0022 title=\u0022Pilgrim\u0026#x27;s Rest\u0022\u003EPilgrim\u0027s Rest\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Alliance_Supporter_8_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Escort_Magister_Lairu_through_the_seer_ruins\u0022 title=\u0022Escort Magister Lairu through the seer ruins\u0022\u003EEscort Magister Lairu through the seer ruins\u003C/a\u003E or \u003Ca href=\u0022/wiki/Defend_Magister_Lairu_while_she_searches_through_the_rubble\u0022 title=\u0022Defend Magister Lairu while she searches through the rubble\u0022\u003EDefend Magister Lairu while she searches through the rubble\u003C/a\u003E near \u003Ca href=\u0022/wiki/Pilgrim%27s_Approach\u0022 title=\u0022Pilgrim\u0026#x27;s Approach\u0022\u003EPilgrim\u0027s Approach\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Gregorios the Beautiful",
+    "Id": 9294,
+    "Link": "/wiki/Gregorios_the_Beautiful",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Pick a flower for \u003Ca href=\u0022/wiki/Hullgardener_Gregorios\u0022 title=\u0022Hullgardener Gregorios\u0022\u003EHullgardener Gregorios\u003C/a\u003E in \u003Ca href=\u0022/wiki/The_Mothmarsh\u0022 title=\u0022The Mothmarsh\u0022\u003EThe Mothmarsh\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Gregorios_the_Beautiful_1_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Gregorios_the_Beautiful_1_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "The flower is at the base of a tree east of \u003Ca href=\u0022/wiki/Infested_Thicket\u0022 title=\u0022Infested Thicket\u0022\u003EInfested Thicket\u003C/a\u003E, slightly above ground level on the eastern side of the tree.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "When Hullgardener Gregorios is around, give him the flower you picked.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Gregorios_the_Beautiful_2_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Gregorios_the_Beautiful_2_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Hullgardener Gregorios is only available when his associated events are active:\n\u003Cul\u003E\u003Cli\u003E\u003Ca href=\u0022/wiki/Destroy_the_Inquest_canisters\u0022 title=\u0022Destroy the Inquest canisters\u0022\u003EDestroy the Inquest canisters\u003C/a\u003E\u003C/li\u003E\u003Cli\u003E\u003Ca href=\u0022/wiki/Return_the_residual_magic_to_the_plants_and_coral_in_the_area\u0022 title=\u0022Return the residual magic to the plants and coral in the area\u0022\u003EReturn the residual magic to the plants and coral in the area\u003C/a\u003E\u003C/li\u003E\u003C/ul\u003E\u003C/li\u003E\u003C/ul\u003E"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "A Crustacean Calamity",
+    "Id": 9297,
+    "Link": "/wiki/A_Crustacean_Calamity",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Location",
+      "Closest waypoint",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Josef_(Crab)",
+            "Text": "Josef (Crab)"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:A_Crustacean_Calamity_Josef.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Josef_(Crab)_location.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Pilgrim%27s_Rest_Waypoint",
+            "Text": "Pilgrim\u0027s Rest Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "At the bottom of the \u003Ca href=\u0022/wiki/Gated_Waterfall\u0022 title=\u0022Gated Waterfall\u0022\u003EGated Waterfall\u003C/a\u003E in \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest\u0022 title=\u0022Pilgrim\u0026#x27;s Rest\u0022\u003EPilgrim\u0027s Rest\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Susanna",
+            "Text": "Susanna"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:A_Crustacean_Calamity_Susanna.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Susanna_location.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Temple_of_Abnegation_Waypoint",
+            "Text": "Temple of Abnegation Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Hiding behind a large fern below the eastern cliff wall of the \u003Ca href=\u0022/wiki/Infested_Thicket\u0022 title=\u0022Infested Thicket\u0022\u003EInfested Thicket\u003C/a\u003E in \u003Ca href=\u0022/wiki/The_Mothmarsh\u0022 title=\u0022The Mothmarsh\u0022\u003EThe Mothmarsh\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Small_Josef",
+            "Text": "Small Josef"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:A_Crustacean_Calamity_Small_Josef.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Small_Josef_location.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Deepwood_Outpost_Waypoint",
+            "Text": "Deepwood Outpost Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Hiding under a large tree and small ledge south of the \u003Ca href=\u0022/wiki/Whispering_Artifact\u0022 title=\u0022Whispering Artifact\u0022\u003EWhispering Artifact\u003C/a\u003E within \u003Ca href=\u0022/wiki/The_Deepwood\u0022 title=\u0022The Deepwood\u0022\u003EThe Deepwood\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Modi",
+            "Text": "Modi"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:A_Crustacean_Calamity_Modi.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Modi_location.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Sanctum_Exterior_Waypoint",
+            "Text": "Sanctum Exterior Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Up high on the large twisted branches around the \u003Ca href=\u0022/wiki/Spire_of_Exaltation\u0022 title=\u0022Spire of Exaltation\u0022\u003ESpire of Exaltation\u003C/a\u003E (south of it) in \u003Ca href=\u0022/wiki/Temple_of_the_Blessed_Mantle\u0022 title=\u0022Temple of the Blessed Mantle\u0022\u003ETemple of the Blessed Mantle\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Magni",
+            "Text": "Magni"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:A_Crustacean_Calamity_Magni.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Magni_location.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Temple_of_Abnegation_Waypoint",
+            "Text": "Temple of Abnegation Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Hiding by a \u003Ca href=\u0022/wiki/Gwyldell\u0022 title=\u0022gwyldell\u0022\u003Egwyldell\u003C/a\u003E spring above the \u003Ca href=\u0022/wiki/Logistics_Depot\u0022 title=\u0022Logistics Depot\u0022\u003ELogistics Depot\u003C/a\u003E in \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Path of the Divine",
+    "Id": 9304,
+    "Link": "/wiki/Path_of_the_Divine",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Nearest POI",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Explore the Sanctum of the Divine with \u003Ca href=\u0022/wiki/Historian_Minna\u0022 title=\u0022Historian Minna\u0022\u003EHistorian Minna\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Dome_of_the_Indelible_Word",
+            "Text": "Dome of the Indelible Word"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Explore_the_temple_with_Historian_Minna\u0022 title=\u0022Explore the temple with Historian Minna\u0022\u003EExplore the temple with Historian Minna\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Defeat the patrolling enchanted spell guardians in the \u003Ca href=\u0022/wiki/Sanctum_of_the_Divine\u0022 title=\u0022Sanctum of the Divine\u0022\u003ESanctum of the Divine\u003C/a\u003E, \u003Ca href=\u0022/wiki/The_Deepwood\u0022 title=\u0022The Deepwood\u0022\u003EDeepwood\u003C/a\u003E, or \u003Ca href=\u0022/wiki/The_Mothmarsh\u0022 title=\u0022The Mothmarsh\u0022\u003EMothmarsh\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete any \u003Ca href=\u0022/wiki/Defeat_the_patrolling_enchanted_spell_guardian\u0022 title=\u0022Defeat the patrolling enchanted spell guardian\u0022\u003EDefeat the patrolling enchanted spell guardian\u003C/a\u003E event\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find and collect seer relics hidden in \u003Ca href=\u0022/wiki/Ley-Drowned_Quarry\u0022 title=\u0022Ley-Drowned Quarry\u0022\u003ELey-Drowned Quarry\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Quarry_Depths",
+            "Text": "Quarry Depths"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Find_and_collect_the_seer_relics_hidden_throughout_the_muck\u0022 title=\u0022Find and collect the seer relics hidden throughout the muck\u0022\u003EFind and collect the seer relics hidden throughout the muck\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Build new stewards on \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Gardesano%27s_Atelier",
+            "Text": "Gardesano\u0027s Atelier"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Help_Steward_Edifi_build_more_stewards\u0022 title=\u0022Help Steward Edifi build more stewards\u0022\u003EHelp Steward Edifi build more stewards\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "After building new stewards, secure the power source while they power up on \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Gardesano%27s_Atelier",
+            "Text": "Gardesano\u0027s Atelier"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the follow-up event to the previous objective: \u003Ca href=\u0022/wiki/Keep_the_ley_infusers_safe_while_Edifi_finishes_the_spell\u0022 title=\u0022Keep the ley infusers safe while Edifi finishes the spell\u0022\u003EKeep the ley infusers safe while Edifi finishes the spell\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the steward Cecco unfuse animals from their seer influence on \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/The_Animal_Apothecary",
+            "Text": "The Animal Apothecary"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Help_Steward_Cecco_unfuse_animals_of_their_seer_influence\u0022 title=\u0022Help Steward Cecco unfuse animals of their seer influence\u0022\u003EHelp Steward Cecco unfuse animals of their seer influence\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Destroy the mysterious artifact in \u003Ca href=\u0022/wiki/The_Deepwood\u0022 title=\u0022The Deepwood\u0022\u003Ethe Deepwoods\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Whispering_Artifact",
+            "Text": "Whispering Artifact"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Destroy_the_mysterious_artifact\u0022 title=\u0022Destroy the mysterious artifact\u0022\u003EDestroy the mysterious artifact\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Clear enemies from the ruins in \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest\u0022 title=\u0022Pilgrim\u0026#x27;s Rest\u0022\u003EPilgrim\u0027s Rest\u003C/a\u003E, \u003Ca href=\u0022/wiki/Temple_of_Abnegation\u0022 title=\u0022Temple of Abnegation\u0022\u003ETemple of Abnegation\u003C/a\u003E, or \u003Ca href=\u0022/wiki/Temple_of_the_Blessed_Mantle\u0022 title=\u0022Temple of the Blessed Mantle\u0022\u003ETemple of the Blessed Mantle\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete any \u003Ca href=\u0022/wiki/Clear_enemies_from_the_ruins\u0022 title=\u0022Clear enemies from the ruins\u0022\u003EClear enemies from the ruins\u003C/a\u003E event\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Defeat seer-enchanted weapons on \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E or in the \u003Ca href=\u0022/wiki/Temple_of_the_Blessed_Mantle\u0022 title=\u0022Temple of the Blessed Mantle\u0022\u003ETemple of the Blessed Mantle\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete any \u003Ca href=\u0022/wiki/Defeat_the_seer-enchanted_weapon\u0022 title=\u0022Defeat the seer-enchanted weapon\u0022\u003EDefeat the seer-enchanted weapon\u003C/a\u003E event\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 10
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Subdue the vexed enchanted spell guardian in the \u003Ca href=\u0022/wiki/Sanctum_of_the_Divine\u0022 title=\u0022Sanctum of the Divine\u0022\u003ESanctum of the Divine\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Issvano%27s_Reliquary",
+            "Text": "Issvano\u0027s Reliquary"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Subdue_the_vexed_enchanted_spell_guardian\u0022 title=\u0022Subdue the vexed enchanted spell guardian\u0022\u003ESubdue the vexed enchanted spell guardian\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 11
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Enter and conquer the first chamber in the \u003Ca href=\u0022/wiki/Temple_of_Abnegation\u0022 title=\u0022Temple of Abnegation\u0022\u003ETemple of Abnegation\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Temple_of_Abnegation_Waypoint",
+            "Text": "Temple of Abnegation Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the event \u003Ca href=\u0022/wiki/Enter_and_conquer_the_first_chamber_in_the_Temple_of_Abnegation\u0022 title=\u0022Enter and conquer the first chamber in the Temple of Abnegation\u0022\u003EEnter and conquer the first chamber in the Temple of Abnegation\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 12
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Enter and conquer the Chamber of Discipline in the Temple of Abnegation.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Chamber_of_Discipline",
+            "Text": "Chamber of Discipline"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the follow-up event to the previous objective: \u003Ca href=\u0022/wiki/Enter_and_conquer_the_Chamber_of_Discipline\u0022 title=\u0022Enter and conquer the Chamber of Discipline\u0022\u003EEnter and conquer the Chamber of Discipline\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 13
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Enter and conquer the Chamber of Regret in the Temple of Abnegation.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the follow-up event to the previous objective: \u003Ca href=\u0022/wiki/Enter_and_conquer_the_Chamber_of_Regret\u0022 title=\u0022Enter and conquer the Chamber of Regret\u0022\u003EEnter and conquer the Chamber of Regret\u003C/a\u003E\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Infiltration Improvisation",
+    "Id": 9308,
+    "Link": "/wiki/Infiltration_Improvisation",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Object Name",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Canach\u0027s Device Component List\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Acquired by reading Canach\u0027s mail.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Sample of Raw Ley Magic\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Concentrated_Ley_Energy",
+            "Text": "Concentrated Ley Energy"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found among some crystals northwest and above of \u003Ca href=\u0022/wiki/Quarry_Depths\u0022 title=\u0022Quarry Depths\u0022\u003EQuarry Depths\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Sample of Raw Seer Magic\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Concentrated_Seer_Magic",
+            "Text": "Concentrated Seer Magic"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found just northwest of \u003Ca href=\u0022/wiki/Temple_of_Abnegation_Waypoint\u0022 title=\u0022Temple of Abnegation Waypoint\u0022\u003ETemple of Abnegation Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Sample of Inquest Magitech\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Inquest_Magitech_Component",
+            "Text": "Inquest Magitech Component"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found just west of \u003Ca href=\u0022/wiki/Sanctum_Exterior_Waypoint\u0022 title=\u0022Sanctum Exterior Waypoint\u0022\u003ESanctum Exterior Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Chunk of Saltpeter\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Saltpeter",
+            "Text": "Saltpeter"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found far northeast of the \u003Ca href=\u0022/wiki/Toppled_Monument\u0022 title=\u0022Toppled Monument\u0022\u003EToppled Monument\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Chunk of Oxidized Copper\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Oxidized_Copper_Deposit",
+            "Text": "Oxidized Copper Deposit"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found on a cliff west and slightly below of \u003Ca href=\u0022/wiki/Ascendant%27s_Way\u0022 title=\u0022Ascendant\u0026#x27;s Way\u0022\u003EAscendant\u0027s Way\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Shard of Alum Crystal\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Alum_Crystal",
+            "Text": "Alum Crystal"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found next to the \u003Ca href=\u0022/wiki/Whispering_Artifact\u0022 title=\u0022Whispering Artifact\u0022\u003EWhispering Artifact\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Chunk of Pyrite Crystal\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Pyrite_Deposit",
+            "Text": "Pyrite Deposit"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found at \u003Ca href=\u0022/wiki/Hydrothermal_Vents\u0022 title=\u0022Hydrothermal Vents\u0022\u003EHydrothermal Vents\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Vial of Crude Oil\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Crude_Oil_Deposit",
+            "Text": "Crude Oil Deposit"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found southeast of \u003Ca href=\u0022/wiki/Infested_Thicket\u0022 title=\u0022Infested Thicket\u0022\u003EInfested Thicket\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 10
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Portable Hourglass\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Portable_Hourglass_(object)",
+            "Text": "Portable Hourglass (object)"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found just east of \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E,\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 11
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Rudimentary Power Cell\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Rudimentary_Power_Cell_(object)",
+            "Text": "Rudimentary Power Cell (object)"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found at \u003Ca href=\u0022/wiki/Arcanological_Survey_Station\u0022 title=\u0022Arcanological Survey Station\u0022\u003EArcanological Survey Station\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 12
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Sheet of Metal\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Sheet_of_Metal_(object)",
+            "Text": "Sheet of Metal (object)"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "In the corner of \u003Ca href=\u0022/wiki/Gardesano%27s_Atelier\u0022 title=\u0022Gardesano\u0026#x27;s Atelier\u0022\u003EGardesano\u0027s Atelier\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 13
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Leather Straps\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Leather_Straps_(object)",
+            "Text": "Leather Straps (object)"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found in a tent northwest of \u003Ca href=\u0022/wiki/Deepwood_Outpost_Waypoint\u0022 title=\u0022Deepwood Outpost Waypoint\u0022\u003EDeepwood Outpost Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Sacking the Inquest",
+    "Id": 9309,
+    "Link": "/wiki/Sacking_the_Inquest",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "First Cache\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Eternity_First_Inquest_Cache.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "To the north-east of  \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E, and east of the  \u003Ca href=\u0022/wiki/Luce%27s_Garden\u0022 title=\u0022Luce\u0026#x27;s Garden\u0022\u003ELuce\u0027s Garden\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Second Cache\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Eternity_Second_Inquest_Cache.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Tucked up against the rock face at the  \u003Ca href=\u0022/wiki/Pilfered_Inquest_Equipment\u0022 title=\u0022Pilfered Inquest Equipment\u0022\u003EPilfered Inquest Equipment\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Third Cache\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Eternity_Third_Inquest_Cache.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "On the high ground above the western edge of the small lake, and west of  \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Fourth Cache\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Eternity_Fourth_Inquest_Cache.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "To the far north-west of  \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E, under a red tree and in sight of \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Fifth Cache\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Eternity_Fifth_Inquest_Cache.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Directly North of the third cache, nested under the roots of a tree. Also directly east of the  \u003Ca href=\u0022/wiki/Aperture_Falls\u0022 title=\u0022Aperture Falls\u0022\u003EAperture Falls\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Sixth Cache\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Eternity_Sixth_Inquest_Cache.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Almost directly below the third cache, on ground level overlooking the west end of the lake and behind the jump mushroom\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Seventh Cache\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Eternity_Seventh_Inquest_Cache.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "On the top level of the ruins at  \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "The Uplift",
+    "Id": 9318,
+    "Link": "/wiki/The_Uplift",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak with Archivist Darchelle about her search.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_1_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_1_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Talk to \u003Ca href=\u0022/wiki/Archivist_Darchelle\u0022 title=\u0022Archivist Darchelle\u0022\u003EArchivist Darchelle\u003C/a\u003E just east of the \u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find this fragment near the Alliance Expedition Camp in a hidden chamber to the east.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_2_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_2_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Use \u003Ca href=\u0022/wiki/Shadowstone_(Pilgrim%27s_Rest)\u0022 title=\u0022shadowstone (Pilgrim\u0026#x27;s Rest)\u0022\u003Eshadowstone\u003C/a\u003E to get into sealed chamber (east).\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Return to Archivist Darchelle.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Back to Archivist Darchelle.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find this fragment south of the Alliance Expedition Camp in a hidden chamber beneath some pilfered Inquest equipment.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_4_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_4_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Use shadowstone to get into sealed chamber (south).\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find this fragment in a vault overlooking the reservoir opposite the Gated Waterfall.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_5_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_5_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Use shadowstone to get into sealed chamber (southwest).\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find this fragment at the end of the Temple of Abnegation minidungeon, near the drop to the Hidden Cellar.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_6_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_6_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "At the end of \u003Ca href=\u0022/wiki/The_Temple_of_Abnegation\u0022 title=\u0022The Temple of Abnegation\u0022\u003EThe Temple of Abnegation\u003C/a\u003E meta event before the drop to the Hidden Cellar.\u003Cbr\u003EOr use a skyscale to fly up to Art Relief Fragment after entering the cave from the water.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find this fragment within the Dilapidated Auditorium in the Temple of the Blessed Mantle.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_7_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Uplift_7_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Inside the \u003Ca href=\u0022/wiki/Eternity%27s_Garden:_Scour_for_Seer_Relics\u0022 title=\u0022Eternity\u0026#x27;s Garden: Scour for Seer Relics\u0022\u003EScour for Seer Relics\u003C/a\u003E adventure area corridor.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Return to Archivist Darchelle with your findings.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Back to Archivist Darchelle.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Scholar of the Garden",
+    "Id": 9321,
+    "Link": "/wiki/Scholar_of_the_Garden",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Gol%27s_Findings",
+            "Text": "Gol\u0027s Findings"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:GolsJournal.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found near \u003Ca href=\u0022/wiki/Restore_the_ley_lines_around_the_quarry\u0022 title=\u0022Restore the ley lines around the quarry\u0022\u003ERestore the ley lines around the quarry\u003C/a\u003E in \u003Ca href=\u0022/wiki/Ley-Drowned_Quarry\u0022 title=\u0022Ley-Drowned Quarry\u0022\u003ELey-Drowned Quarry\u003C/a\u003E.  Labeled as \u0022Gol\u0027s Findings\u0022 and only available after completion of the event.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Meliore%27s_Journal",
+            "Text": "Meliore\u0027s Journal"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:MelioresJournal.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "In the room west of \u003Ca href=\u0022/wiki/The_Forge\u0022 title=\u0022The Forge\u0022\u003EThe Forge\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Aged_Tablet",
+            "Text": "Aged Tablet"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:AgedTablet.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "In the room east of \u003Ca href=\u0022/wiki/The_Forge\u0022 title=\u0022The Forge\u0022\u003EThe Forge\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Edvige%27s_Journal",
+            "Text": "Edvige\u0027s Journal"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:EdvigesJournal.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "In the room north of the passage within the structure underneath \u003Ca href=\u0022/wiki/Spire_of_Exaltation\u0022 title=\u0022Spire of Exaltation\u0022\u003ESpire of Exaltation\u003C/a\u003E. The room is inside the temple building at ground level. Enter just west of \u003Ca href=\u0022/wiki/Issvano%27s_Reliquary\u0022 title=\u0022Issvano\u0026#x27;s Reliquary\u0022\u003EIssvano\u0027s Reliquary\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Artificer%27s_Directive",
+            "Text": "Artificer\u0027s Directive"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:ArtificersDirective.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "North-east in the \u003Ca href=\u0022/wiki/Gardesano%27s_Atelier\u0022 title=\u0022Gardesano\u0026#x27;s Atelier\u0022\u003EGardesano\u0027s Atelier\u003C/a\u003E room on \u003Ca href=\u0022/wiki/Artificer%27s_Islet\u0022 title=\u0022Artificer\u0026#x27;s Islet\u0022\u003EArtificer\u0027s Islet\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Warning:_Peculiar_Inquest_Experiments",
+            "Text": "Warning: Peculiar Inquest Experiments"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:PeculiarInquestExperiments.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Pilgrim%27s_Rest_Waypoint",
+            "Text": "Pilgrim\u0027s Rest Waypoint"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Castoran_Entomology_Research",
+            "Text": "Castoran Entomology Research"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:CastoranEntomologyResearch.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Deserted_Inquest_Camp\u0022 title=\u0022Deserted Inquest Camp\u0022\u003EDeserted Inquest Camp\u003C/a\u003E. Also adjacent to the \u003Ca href=\u0022/wiki/Biological_Sample\u0022 title=\u0022Biological Sample\u0022\u003EBiological Sample\u003C/a\u003E that grants the \u003Ca href=\u0022/wiki/Beetle_Research\u0022 title=\u0022Beetle Research\u0022\u003EBeetle Research\u003C/a\u003E achievement.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Tablet_of_Surrender",
+            "Text": "Tablet of Surrender"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:TabletofSurrender.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Temple_of_Abnegation_Waypoint",
+            "Text": "Temple of Abnegation Waypoint"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/The_Way_Things_Are",
+            "Text": "The Way Things Are"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:TheWayThingsAre.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E SW in a tent\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 10
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Water_Flowing_Again_in_Redplain",
+            "Text": "Water Flowing Again in Redplain"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:TheWayThingsAre.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Pilgrim%27s_Rest_Waypoint\u0022 title=\u0022Pilgrim\u0026#x27;s Rest Waypoint\u0022\u003EPilgrim\u0027s Rest Waypoint\u003C/a\u003E SW in a tent\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 11
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Those_Who_Watch",
+            "Text": "Those Who Watch"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:ThoseWhoWatch.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Issvano%27s_Reliquary",
+            "Text": "Issvano\u0027s Reliquary"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 12
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Aging_Seer_Scroll",
+            "Text": "Aging Seer Scroll"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:AgingSeerScroll.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Raul%27s_Watch\u0022 title=\u0022Raul\u0026#x27;s Watch\u0022\u003ERaul\u0027s Watch\u003C/a\u003E on the chained floating island with the tower\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 13
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Biological_Sample:_Larva_Coleoptera",
+            "Text": "Biological Sample: Larva Coleoptera"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:LarvaColeopetera.png"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Deserted_Inquest_Camp",
+            "Text": "Deserted Inquest Camp"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Inquest Instigator",
+    "Id": 9329,
+    "Link": "/wiki/Inquest_Instigator",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help steal and secure a cache of Inquest weapons in the forge.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_secure_and_steal_Inquest_weaponry\u0022 title=\u0022Help secure and steal Inquest weaponry\u0022\u003EHelp secure and steal Inquest weaponry\u003C/a\u003E at \u003Ca href=\u0022/wiki/Supra_Fortis\u0022 title=\u0022Supra Fortis\u0022\u003ESupra Fortis\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Destroy an Inquest bridge due north of Artificer\u0027s Islet.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Destroy_the_Inquest_bridge\u0022 title=\u0022Destroy the Inquest bridge\u0022\u003EDestroy the Inquest bridge\u003C/a\u003E at \u003Ca href=\u0022/wiki/Inquest_Bridgehead\u0022 title=\u0022Inquest Bridgehead\u0022\u003EInquest Bridgehead\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Defeat a Steward of Galdra that has been augmented by the Inquest.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Defeat_the_Inquest-augmented_Steward_of_Galdra\u0022 title=\u0022Defeat the Inquest-augmented Steward of Galdra\u0022\u003EDefeat the Inquest-augmented Steward of Galdra\u003C/a\u003E at \u003Ca href=\u0022/wiki/Supra_Fortis\u0022 title=\u0022Supra Fortis\u0022\u003ESupra Fortis\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Assist in purging the Stewards of Galdra of Inquest influence near Ley-Drowned Quarry.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Free_the_stewards_of_their_Inquest_influence\u0022 title=\u0022Free the stewards of their Inquest influence\u0022\u003EFree the stewards of their Inquest influence\u003C/a\u003E at \u003Ca href=\u0022/wiki/Toppled_Monument\u0022 title=\u0022Toppled Monument\u0022\u003EToppled Monument\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help steal and secure a cache of Inquest weapons to the south of the Sanctum of the Divine.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Secure_and_extract_Inquest_weaponry\u0022 title=\u0022Secure and extract Inquest weaponry\u0022\u003ESecure and extract Inquest weaponry\u003C/a\u003E east of \u003Ca href=\u0022/wiki/Sanctum_Exterior_Waypoint\u0022 title=\u0022Sanctum Exterior Waypoint\u0022\u003ESanctum Exterior Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Use stolen Inquest tech to listen in on radio transmissions near Pilgrim\u0027s Rest.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_Sulien_intercept_Inquest_radio_frequencies\u0022 title=\u0022Help Sulien intercept Inquest radio frequencies\u0022\u003EHelp Sulien intercept Inquest radio frequencies\u003C/a\u003E at \u003Ca href=\u0022/wiki/Pilfered_Inquest_Equipment\u0022 title=\u0022Pilfered Inquest Equipment\u0022\u003EPilfered Inquest Equipment\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Destroy an Inquest bridge leading to the Deepwood.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Destroy_the_Inquest_bridge\u0022 title=\u0022Destroy the Inquest bridge\u0022\u003EDestroy the Inquest bridge\u003C/a\u003E just southwest of \u003Ca href=\u0022/wiki/Ascendant%27s_Way\u0022 title=\u0022Ascendant\u0026#x27;s Way\u0022\u003EAscendant\u0027s Way\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Assist in purging the Stewards of Galdra of Inquest influence near Venomgrove Observatory.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Use_Imren%27s_spellbook_to_aid_the_Inquest-controlled_stewards\u0022 title=\u0022Use Imren\u0026#x27;s spellbook to aid the Inquest-controlled stewards\u0022\u003EUse Imren\u0027s spellbook to aid the Inquest-controlled stewards\u003C/a\u003E southeast of \u003Ca href=\u0022/wiki/Raul%27s_Watch\u0022 title=\u0022Raul\u0026#x27;s Watch\u0022\u003ERaul\u0027s Watch\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Sabotage tech that the Inquest are using to harvest magic in Ley-Drowned Quarry.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Destroy_the_Inquest_canisters\u0022 title=\u0022Destroy the Inquest canisters\u0022\u003EDestroy the Inquest canisters\u003C/a\u003E at \u003Ca href=\u0022/wiki/Crumbling_Edifice\u0022 title=\u0022Crumbling Edifice\u0022\u003ECrumbling Edifice\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Malicious Intent",
+    "Id": 9350,
+    "Link": "/wiki/Malicious_Intent_(achievement)",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found among the Inquest consoles near the \u003Ca href=\u0022/wiki/Attuning_Chamber\u0022 title=\u0022Attuning Chamber\u0022\u003EAttuning Chamber\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Kuda%27s_Audio_Log_map_1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "At the \u003Ca href=\u0022/wiki/Ley_Distributary\u0022 title=\u0022Ley Distributary\u0022\u003ELey Distributary\u003C/a\u003E on a console to the northeast in the \u003Ca href=\u0022/wiki/Attuning_Chamber\u0022 title=\u0022Attuning Chamber\u0022\u003EAttuning Chamber\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found in the Inquest facility inside the \u003Ca href=\u0022/wiki/Ordnance_Depot\u0022 title=\u0022Ordnance Depot\u0022\u003EOrdnance Depot\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Kuda%27s_Audio_Log_map_2.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "In \u003Ca href=\u0022/wiki/Ordnance_Depot\u0022 title=\u0022Ordnance Depot\u0022\u003EOrdnance Depot\u003C/a\u003E where the southwest heart is located, get a disguise, go down the spiraling stairs, inside a \u003Ca href=\u0022/wiki/Storage_Cellar\u0022 title=\u0022Storage Cellar\u0022\u003EStorage Cellar\u003C/a\u003E to the southwest.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found high above the \u003Ca href=\u0022/wiki/Sealed_Vestibule\u0022 title=\u0022Sealed Vestibule\u0022\u003ESealed Vestibule\u003C/a\u003E on a large fungal growth.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Kuda%27s_Audio_Log_map_3.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "From \u003Ca href=\u0022/wiki/Sealed_Vestibule_Waypoint\u0022 title=\u0022Sealed Vestibule Waypoint\u0022\u003ESealed Vestibule Waypoint\u003C/a\u003E, look above to the northeast, on top of a shelf mushroom.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found on a rocky outcrop just south of the \u003Ca href=\u0022/wiki/Navarium_Core\u0022 title=\u0022Navarium Core\u0022\u003ENavarium Core\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Kuda%27s_Audio_Log_map_4.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Northwest from the \u003Ca href=\u0022/wiki/Hall_of_Assemblage_Waypoint\u0022 title=\u0022Hall of Assemblage Waypoint\u0022\u003EHall of Assemblage Waypoint\u003C/a\u003E through the \u003Ca href=\u0022/wiki/Subterranean_Corridor\u0022 title=\u0022Subterranean Corridor\u0022\u003ESubterranean Corridor\u003C/a\u003E. Take the second tunnel to the left and its at the edge of the rock with roots.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found in a hallway in the \u003Ca href=\u0022/wiki/Augmented_Atelier\u0022 title=\u0022Augmented Atelier\u0022\u003EAugmented Atelier\u003C/a\u003E.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Kuda%27s_Audio_Log_map_5.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Underneath the northwestern console at \u003Ca href=\u0022/wiki/Tactician%27s_Chantry\u0022 title=\u0022Tactician\u0026#x27;s Chantry\u0022\u003ETactician\u0027s Chantry\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Chak Studies",
+    "Id": 9353,
+    "Link": "/wiki/Chak_Studies",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found somewhere in the Infested Sluiceways.\u003Cbr\u003EHint: Can only be revealed using your skimmer\u0027s Aetherlocation skill.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Chak_Studies_map_1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "On the northern side of the \u003Ca href=\u0022/wiki/Infested_Sluiceways\u0022 title=\u0022Infested Sluiceways\u0022\u003EInfested Sluiceways\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found where water falls into a shallow pool east of the Ley Distributary.\u003Cbr\u003EHint: Can only be revealed using your skimmer\u0027s Aetherlocation skill.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Chak_Studies_map_2.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Near the water in the passage leading from the north-east exit of \u003Ca href=\u0022/wiki/Attuning_Chamber\u0022 title=\u0022Attuning Chamber\u0022\u003EAttuning Chamber\u003C/a\u003E to just north-west of \u003Ca href=\u0022/wiki/Ley_Barbican\u0022 title=\u0022Ley Barbican\u0022\u003ELey Barbican\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Found on an overlook south of the Navarium Core.\u003Cbr\u003EHint: Can only be revealed using your skimmer\u0027s Aetherlocation skill.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Chak_Studies_map_3.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "On an overlook south of \u003Ca href=\u0022/wiki/Navarium_Core\u0022 title=\u0022Navarium Core\u0022\u003ENavarium Core\u003C/a\u003E, near one of Kuda\u0027s audio logs.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Historian of the Leyspring",
+    "Id": 9377,
+    "Link": "/wiki/Historian_of_the_Leyspring",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the Astral Ward sort stewards based on their magical alignment near the Sealed Vestibule.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_the_Astral_Ward_sort_stewards_based_on_their_magical_alignment\u0022 title=\u0022Help the Astral Ward sort stewards based on their magical alignment\u0022\u003EHelp the Astral Ward sort stewards based on their magical alignment\u003C/a\u003E at \u003Ca href=\u0022/wiki/Ley_Altar\u0022 title=\u0022Ley Altar\u0022\u003ELey Altar\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the Astral Ward sort stewards based on their magical alignment near the Auguratorium.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_the_Astral_Ward_sort_stewards_based_on_their_magical_alignment\u0022 title=\u0022Help the Astral Ward sort stewards based on their magical alignment\u0022\u003EHelp the Astral Ward sort stewards based on their magical alignment\u003C/a\u003E at \u003Ca href=\u0022/wiki/Tactician%27s_Chantry\u0022 title=\u0022Tactician\u0026#x27;s Chantry\u0022\u003ETactician\u0027s Chantry\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Shrink down to a miniscule size and help Arcane Engineer Grania repair a steward from the inside.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Shrink_down_to_a_miniscule_size_and_repair_the_steward_from_the_inside\u0022 title=\u0022Shrink down to a miniscule size and repair the steward from the inside\u0022\u003EShrink down to a miniscule size and repair the steward from the inside\u003C/a\u003E southeast of \u003Ca href=\u0022/wiki/Storage_Cellar\u0022 title=\u0022Storage Cellar\u0022\u003EStorage Cellar\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Deliver tomes and missives to the ghosts of seer elders as they debate battle plans against the mursaat.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Deliver_tomes_and_missives_to_the_ghosts_of_the_elders_as_they_debate_battle_plans\u0022 title=\u0022Deliver tomes and missives to the ghosts of the elders as they debate battle plans\u0022\u003EDeliver tomes and missives to the ghosts of the elders as they debate battle plans\u003C/a\u003E at \u003Ca href=\u0022/wiki/Tactician%27s_Chantry\u0022 title=\u0022Tactician\u0026#x27;s Chantry\u0022\u003ETactician\u0027s Chantry\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the anxious steward prepare for his creator\u0027s return.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_the_anxious_steward_prepare_for_his_creator%27s_return\u0022 title=\u0022Help the anxious steward prepare for his creator\u0026#x27;s return\u0022\u003EHelp the anxious steward prepare for his creator\u0027s return\u003C/a\u003E at \u003Ca href=\u0022/wiki/Dreaming_Chambers\u0022 title=\u0022Dreaming Chambers\u0022\u003EDreaming Chambers\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the stewards tend to the subterranean garden.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_the_stewards_tend_to_the_subterranean_garden\u0022 title=\u0022Help the stewards tend to the subterranean garden\u0022\u003EHelp the stewards tend to the subterranean garden\u003C/a\u003E at \u003Ca href=\u0022/wiki/Attuning_Chamber\u0022 title=\u0022Attuning Chamber\u0022\u003EAttuning Chamber\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help Steward Isnard stabilize the atelier and fight back against the Inquest.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_Steward_Isnard_stabilize_the_atelier\u0022 title=\u0022Help Steward Isnard stabilize the atelier\u0022\u003EHelp Steward Isnard stabilize the atelier\u003C/a\u003E at \u003Ca href=\u0022/wiki/Augmented_Atelier\u0022 title=\u0022Augmented Atelier\u0022\u003EAugmented Atelier\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Assist Steward Divo while he performs his creator\u0027s last work.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Assist_Steward_Divo_while_he_performs_his_creator%27s_last_work\u0022 title=\u0022Assist Steward Divo while he performs his creator\u0026#x27;s last work\u0022\u003EAssist Steward Divo while he performs his creator\u0027s last work\u003C/a\u003E at \u003Ca href=\u0022/wiki/Wailer%27s_Pulpit\u0022 title=\u0022Wailer\u0026#x27;s Pulpit\u0022\u003EWailer\u0027s Pulpit\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "The All-Seeing Eye",
+    "Id": 9397,
+    "Link": "/wiki/The_All-Seeing_Eye",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak with Arcane Eye Agent Blaff to learn more about the Arcane Eye\u0027s target.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Arcaneye1b.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Arcaneye1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located south of \u003Ca href=\u0022/wiki/Storage_Cellar\u0022 title=\u0022Storage Cellar\u0022\u003EStorage Cellar\u003C/a\u003E - near the \u003Ca href=\u0022/wiki/Astral_Ward_Agent_Snarlcrow\u0022 title=\u0022Astral Ward Agent Snarlcrow\u0022\u003EAstral Ward Agent Snarlcrow\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Hack an Inquest computer to gain intel.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye2_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye2_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located in the \u003Ca href=\u0022/wiki/Doyen%27s_Adytum\u0022 title=\u0022Doyen\u0026#x27;s Adytum\u0022\u003EDoyen\u0027s Adytum\u003C/a\u003E, on the north edge of the area where the \u003Ca href=\u0022/wiki/Defend_the_rifts_in_the_Doyen%27s_Adytum\u0022 title=\u0022Defend the rifts in the Doyen\u0026#x27;s Adytum\u0022\u003EDefend the rifts in the Doyen\u0027s Adytum\u003C/a\u003E event takes part. Hack the console in a Simon Says minigame and then speak to Blaff. If step 3 has already been completed, speak to Blaff again afterwards.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help Arcane Eye Agent Zada decide which rumors to spread.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye3_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye3_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Agent Zada is located in the \u003Ca href=\u0022/wiki/Ordnance_Depot\u0022 title=\u0022Ordnance Depot\u0022\u003EOrdnance Depot\u003C/a\u003E, south of the \u003Ca href=\u0022/wiki/Gloamlit_Courtyard\u0022 title=\u0022Gloamlit Courtyard\u0022\u003EGloamlit Courtyard\u003C/a\u003E on the top of the stairs. Talk to Zada and then to Blaff beside her. If step 2 has already been completed, speak to Blaff again afterwards.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Paint fake runes on the ground.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye4_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye4_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Go through the courtyard to the north-west, to the \u003Ca href=\u0022/wiki/Dreaming_Chambers\u0022 title=\u0022Dreaming Chambers\u0022\u003EDreaming Chambers\u003C/a\u003E. You\u0027ll find three spots on the floor, marked with the collection marker. Interact with those and paint three fake runes on the tiles.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Paint fake runes on the ground.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Paint the second rune.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Paint fake runes on the ground.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Paint the third rune.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the agent spread tracking line across the Inquest lab.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye8_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye8_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located near the \u003Ca href=\u0022/wiki/Primus_Minor_Research_Annex\u0022 title=\u0022Primus Minor Research Annex\u0022\u003EPrimus Minor Research Annex\u003C/a\u003E. Talk to Agent Blaff, then run through all marks on the red platforms beside him. Talk to Agent Blaff again.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place imitation artifacts to lure Drugga.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye9_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye9_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Grab a fake artifact from Agent Blaff, who is now near the pile of wooden beams at \u003Ca href=\u0022/wiki/Alliance_Listening_Post\u0022 title=\u0022Alliance Listening Post\u0022\u003EAlliance Listening Post\u003C/a\u003E. Place the first artifact in the southern corner of the \u003Ca href=\u0022/wiki/Wailer%27s_Pulpit\u0022 title=\u0022Wailer\u0026#x27;s Pulpit\u0022\u003EWailer\u0027s Pulpit\u003C/a\u003E area.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place imitation artifacts to lure Drugga.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye10_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye10_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place the second artifact on the pedestal near the stairs west of \u003Ca href=\u0022/wiki/Augmented_Atelier\u0022 title=\u0022Augmented Atelier\u0022\u003EAugmented Atelier\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 10
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place imitation artifacts to lure Drugga.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye11_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye11_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place the third artifact behind the tent at \u003Ca href=\u0022/wiki/Alliance_Listening_Post\u0022 title=\u0022Alliance Listening Post\u0022\u003EAlliance Listening Post\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 11
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place imitation artifacts to lure Drugga.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye12_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye12_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place the fourth artifact on the semicircular platform NW of the \u003Ca href=\u0022/wiki/Doyen%27s_Adytum_Waypoint\u0022 title=\u0022Doyen\u0026#x27;s Adytum Waypoint\u0022\u003EDoyen\u0027s Adytum Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 12
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help build holographic blockers around the area to set a trap.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye13_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye13_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Meet Agent Blaff in the cave NW of \u003Ca href=\u0022/wiki/Fool%27s_Maze\u0022 title=\u0022Fool\u0026#x27;s Maze\u0022\u003EFool\u0027s Maze\u003C/a\u003E. (See step 14 for the exact location.) Talk to him and then activate the first holographic blocker in the corridor leading north to the \u003Ca href=\u0022/wiki/Hidden_Burrow\u0022 title=\u0022Hidden Burrow\u0022\u003EHidden Burrow\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 13
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help build holographic blockers around the area to set a trap.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye14_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye14_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Next holographic blocker site is SSW from \u003Ca href=\u0022/wiki/Hidden_Burrow\u0022 title=\u0022Hidden Burrow\u0022\u003EHidden Burrow\u003C/a\u003E. If you stand near \u003Ca href=\u0022/wiki/Narcisse\u0022 title=\u0022Narcisse\u0022\u003ENarcisse\u003C/a\u003E at the POI and turn around, you should be able to see the mark in the short corridor.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 14
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help build holographic blockers around the area to set a trap.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye15_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye15_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "The last holographic blocker is near \u003Ca href=\u0022/wiki/Arcane_Eye_Agent_Blaff\u0022 title=\u0022Arcane Eye Agent Blaff\u0022\u003EAgent Blaff\u003C/a\u003E. Turn west from him and you should see the mark. Activate and return to Blaff.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 15
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Locate Arcane Eye Agent Blaff to see if his plan worked.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye16_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Allseeingeye16_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Go to \u003Ca href=\u0022/wiki/The_Scriptorium\u0022 title=\u0022The Scriptorium\u0022\u003EThe Scriptorium\u003C/a\u003E. Examine the body on the ground.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Bane of Inquest",
+    "Id": 9401,
+    "Link": "/wiki/Bane_of_Inquest",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Disguise yourself and destroy Inquest communication devices near the Ordnance Depot.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Disguise_yourself_and_destroy_Inquest_communication_devices\u0022 title=\u0022Disguise yourself and destroy Inquest communication devices\u0022\u003EDisguise yourself and destroy Inquest communication devices\u003C/a\u003E at \u003Ca href=\u0022/wiki/Primus_Minor\u0022 title=\u0022Primus Minor\u0022\u003EPrimus Minor\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Defend the Gloamlit Courtyard from the Inquest.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Defend_the_Gloamlit_Courtyard_from_the_Inquest\u0022 title=\u0022Defend the Gloamlit Courtyard from the Inquest\u0022\u003EDefend the Gloamlit Courtyard from the Inquest\u003C/a\u003E at \u003Ca href=\u0022/wiki/Gloamlit_Courtyard\u0022 title=\u0022Gloamlit Courtyard\u0022\u003EGloamlit Courtyard\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Clear the area of Inquest spies and destroy their equipment near the Doyen\u0027s Adytum.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Clear_the_area_of_Inquest_spies_and_destroy_their_equipment\u0022 title=\u0022Clear the area of Inquest spies and destroy their equipment\u0022\u003EClear the area of Inquest spies and destroy their equipment\u003C/a\u003E south of \u003Ca href=\u0022/wiki/Hidden_Burrow\u0022 title=\u0022Hidden Burrow\u0022\u003EHidden Burrow\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Clear the area of Inquest spies and destroy their equipment near the Sealed Vestibule.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Clear_the_area_of_Inquest_spies_and_destroy_their_equipment\u0022 title=\u0022Clear the area of Inquest spies and destroy their equipment\u0022\u003EClear the area of Inquest spies and destroy their equipment\u003C/a\u003E at \u003Ca href=\u0022/wiki/Path_of_the_Uncloaked\u0022 title=\u0022Path of the Uncloaked\u0022\u003EPath of the Uncloaked\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Defend the Auguratorium from the Inquest.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Defend_the_Auguratorium_from_the_Inquest\u0022 title=\u0022Defend the Auguratorium from the Inquest\u0022\u003EDefend the Auguratorium from the Inquest\u003C/a\u003E at \u003Ca href=\u0022/wiki/Tactician%27s_Chantry\u0022 title=\u0022Tactician\u0026#x27;s Chantry\u0022\u003ETactician\u0027s Chantry\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help Astral Ward Mage Piera capture and secure a choke point to protect the Hall of Assemblage\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_Astral_Ward_Mage_Piera_capture_and_secure_the_area\u0022 title=\u0022Help Astral Ward Mage Piera capture and secure the area\u0022\u003EHelp Astral Ward Mage Piera capture and secure the area\u003C/a\u003E northeast of \u003Ca href=\u0022/wiki/Hall_of_Assemblage_Waypoint\u0022 title=\u0022Hall of Assemblage Waypoint\u0022\u003EHall of Assemblage Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Help the Astral Ward set up for an ambush.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Help_the_Astral_Ward_set_up_for_an_ambush\u0022 title=\u0022Help the Astral Ward set up for an ambush\u0022\u003EHelp the Astral Ward set up for an ambush\u003C/a\u003E at \u003Ca href=\u0022/wiki/Subterranean_Corridor\u0022 title=\u0022Subterranean Corridor\u0022\u003ESubterranean Corridor\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "The Helmsmen of the Leyspring",
+    "Id": 9430,
+    "Link": "/wiki/The_Helmsmen_of_the_Leyspring",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Location",
+      "Closest waypoint",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Insetto the Core-Eater\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Helmsmen_of_the_Leyspring_1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Insetto_the_Core-Eater_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Sealed_Vestibule_Waypoint",
+            "Text": "Sealed Vestibule Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "At the edge of the pit at \u003Ca href=\u0022/wiki/Chak_Hive\u0022 title=\u0022Chak Hive\u0022\u003EChak Hive\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Cimice the Steward-Slayer\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Helmsmen_of_the_Leyspring_2.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Cimice_the_Steward-Slayer_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Doyen%27s_Adytum_Waypoint",
+            "Text": "Doyen\u0027s Adytum Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "In the pond above \u003Ca href=\u0022/wiki/The_Dueling_Halls\u0022 title=\u0022The Dueling Halls\u0022\u003EThe Dueling Halls\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Mosca the Wall-Crusher\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Helmsmen_of_the_Leyspring_3.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Mosca_the_Wall-Crusher_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Sealed_Vestibule_Waypoint",
+            "Text": "Sealed Vestibule Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "On a ledge a bit west of \u003Ca href=\u0022/wiki/Ley_Barbican\u0022 title=\u0022Ley Barbican\u0022\u003ELey Barbican\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Zanzara the Ley-Hunter\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Helmsmen_of_the_Leyspring_4.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Zanzara_the_Ley-Hunter_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Doyen%27s_Adytum_Waypoint",
+            "Text": "Doyen\u0027s Adytum Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "South of the waypoint, in the tunnel just south of \u003Ca href=\u0022/wiki/Wailer%27s_Pulpit\u0022 title=\u0022Wailer\u0026#x27;s Pulpit\u0022\u003EWailer\u0027s Pulpit\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Vespa the Atelier-Vandal\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Helmsmen_of_the_Leyspring_5.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Vespa_the_Atelier-Vandal_location.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Hall_of_Assemblage_Waypoint",
+            "Text": "Hall of Assemblage Waypoint"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Just east of the heart NPC at \u003Ca href=\u0022/wiki/Storage_Cellar\u0022 title=\u0022Storage Cellar\u0022\u003EStorage Cellar\u003C/a\u003E, up a ledge.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "The Tale of Bessie",
+    "Id": 9433,
+    "Link": "/wiki/The_Tale_of_Bessie",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find and speak to the confused cow somewhere in Leyspring Hollows.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "The confused cow, \u003Ca href=\u0022/wiki/Bessie\u0022 title=\u0022Bessie\u0022\u003EBessie\u003C/a\u003E, is found on a pillar just north of \u003Ca href=\u0022/wiki/Crystalline_Nidus\u0022 title=\u0022Crystalline Nidus\u0022\u003ECrystalline Nidus\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Examine the strange rift near the confused cow.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_2.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Interact with the \u003Ca href=\u0022/wiki/Strange_Rift\u0022 title=\u0022Strange Rift\u0022\u003EStrange Rift\u003C/a\u003E next to her.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Enter the strange rift.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "The rift will teleport you out to \u003Ca href=\u0022/wiki/Yak%27s_Bend\u0022 title=\u0022Yak\u0026#x27;s Bend\u0022\u003EYak\u0027s Bend\u003C/a\u003E in \u003Ca href=\u0022/wiki/Frostgorge_Sound\u0022 title=\u0022Frostgorge Sound\u0022\u003EFrostgorge Sound\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find something at Yak\u0027s Bend in Frostgorge Sound that could identify your next move.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_4.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Walk down the cliff to the east and talk to \u003Ca href=\u0022/wiki/Ranch_Hand_Ysola\u0022 title=\u0022Ranch Hand Ysola\u0022\u003ERanch Hand Ysola\u003C/a\u003E, southwest of \u003Ca href=\u0022/wiki/Yak%27s_Bend_Waypoint\u0022 title=\u0022Yak\u0026#x27;s Bend Waypoint\u0022\u003EYak\u0027s Bend Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find rancher Cantis Sparksmelt somewhere in Diessa Plateau.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_5.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/Rancher_Cantis_Sparksmelt\u0022 title=\u0022Rancher Cantis Sparksmelt\u0022\u003ERancher Cantis Sparksmelt\u003C/a\u003E is found just south of \u003Ca href=\u0022/wiki/Dawnright_Estate_Waypoint\u0022 title=\u0022Dawnright Estate Waypoint\u0022\u003EDawnright Estate Waypoint\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak with rancher Cantis Sparksmelt.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_6.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Talk to \u003Ca href=\u0022/wiki/Rancher_Cantis_Sparksmelt\u0022 title=\u0022Rancher Cantis Sparksmelt\u0022\u003ERancher Cantis Sparksmelt\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Pick up Bessie\u0027s toy.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_7.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Interact with \u003Ca href=\u0022/wiki/Bessie%27s_Toy\u0022 title=\u0022Bessie\u0026#x27;s Toy\u0022\u003EBessie\u0027s Toy\u003C/a\u003E behind Cantis.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Using Bessie\u0027s toy as motivation, summon a new rift using the Heart of the Obscure.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Interact with the icon to summon a rift with the \u003Ca href=\u0022/wiki/Heart_of_the_Obscure\u0022 title=\u0022Heart of the Obscure\u0022\u003EHeart of the Obscure\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 9
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Use the attuned rift to return to Bessie in Leyspring Hollows.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_9.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Interact with the \u003Ca href=\u0022/wiki/Attuned_Rift\u0022 title=\u0022Attuned Rift\u0022\u003EAttuned Rift\u003C/a\u003E to return to \u003Ca href=\u0022/wiki/Leyspring_Hollows\u0022 title=\u0022Leyspring Hollows\u0022\u003ELeyspring Hollows\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 10
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Use Bessie\u0027s toy to convince her to go back into the rift.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Interact with Bessie again.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 11
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Follow Bessie into the rift.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_2.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Return to \u003Ca href=\u0022/wiki/Diessa_Plateau\u0022 title=\u0022Diessa Plateau\u0022\u003EDiessa Plateau\u003C/a\u003E by interacting with the Strange Rift or by other means.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 12
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speak with rancher Cantis Sparksmelt again.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:The_Tale_of_Bessie_6.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Talk to Cantis again.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Final Preparations: Castoran Creatures",
+    "Id": 9450,
+    "Link": "/wiki/Final_Preparations:_Castoran_Creatures",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "NPCs",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Search the southern area of the Ley-Drowned Quarry.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Final_Preparations_Castoran_Creatures_01_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Friendly_Boar",
+            "Text": "Friendly Boar"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located at \u003Ca href=\u0022/wiki/Toppled_Monument\u0022 title=\u0022Toppled Monument\u0022\u003EToppled Monument\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Search the northern fringes of the Mothmarsh.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Final_Preparations_Castoran_Creatures_02_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Friendly_Moth",
+            "Text": "Friendly Moth"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/File:Ramp_up_(map_icon).png\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Ramp up (map icon).png\u0022 src=\u0022/images/Ramp_up_%28map_icon%29.png\u0022\u003E\u003C/a\u003E Located slightly south of \u003Ca href=\u0022/wiki/Kitshark_Den\u0022 title=\u0022Kitshark Den\u0022\u003EKitshark Den\u003C/a\u003E Ascend up.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Search the northern underwater area of the Ley-Drowned Quarry.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Final_Preparations_Castoran_Creatures_03_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Friendly_Crab",
+            "Text": "Friendly Crab"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "\u003Ca href=\u0022/wiki/File:Ramp_up_(map_icon).png\u0022 class=\u0022image\u0022\u003E\u003Cimg alt=\u0022Ramp up (map icon).png\u0022 src=\u0022/images/Ramp_up_%28map_icon%29.png\u0022\u003E\u003C/a\u003E Located west of \u003Ca href=\u0022/wiki/Quarry_Depths\u0022 title=\u0022Quarry Depths\u0022\u003EQuarry Depths\u003C/a\u003E - underwater..\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Search the northern corners of the Deepwood.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Final_Preparations_Castoran_Creatures_04_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Friendly_Beetle",
+            "Text": "Friendly Beetle"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located just south of \u003Ca href=\u0022/wiki/The_First_Elder\u0022 title=\u0022The First Elder\u0022\u003EThe First Elder\u003C/a\u003E\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Search the southern beaches of the Temple of the Blessed Mantle.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Final_Preparations_Castoran_Creatures_05_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Friendly_Wavehawk",
+            "Text": "Friendly Wavehawk"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located south of, and below, \u003Ca href=\u0022/wiki/Ascendant%27s_Way\u0022 title=\u0022Ascendant\u0026#x27;s Way\u0022\u003EAscendant\u0027s Way\u003C/a\u003E.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Final Preparations",
+    "Id": 9451,
+    "Link": "/wiki/Final_Preparations",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Object name",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Blessing of the Wizards\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Blessing_of_the_Wizards_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Blessing_of_the_Wizards",
+            "Text": "Blessing of the Wizards"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Speaking with \u003Ca href=\u0022/wiki/Waiting_Dawn\u0022 title=\u0022Waiting Dawn\u0022\u003EWaiting Dawn\u003C/a\u003E. She will task you to the other 5 initial items.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Visit Kela\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Visit_Kela_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Visit_Kela",
+            "Text": "Visit Kela"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Talk to \u003Ca href=\u0022/wiki/Westergard\u0022 title=\u0022Westergard\u0022\u003EWestergard\u003C/a\u003E over at \u003Ca href=\u0022/wiki/Seneschal_Sands\u0022 title=\u0022Seneschal Sands\u0022\u003ESeneschal Sands\u003C/a\u003E. Select the artifact that sparkles.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Visit the Gwyldell\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Visit_the_Gwyldell_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Visit_the_Gwyldell",
+            "Text": "Visit the Gwyldell"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Travel to \u003Ca href=\u0022/wiki/Starlit_Weald\u0022 title=\u0022Starlit Weald\u0022\u003EStarlit Weald\u003C/a\u003E and navigate southeast of \u003Ca href=\u0022/wiki/Giant%27s_Lap\u0022 title=\u0022Giant\u0026#x27;s Lap\u0022\u003EGiant\u0027s Lap\u003C/a\u003E. Collect the Strange Fern around the area and plant them in the Fertile Ground locations in the ring.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Interact With Castoran Creatures\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 6,
+          "TypeValue": {}
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Interact_With_Castoran_Creatures",
+            "Text": "Interact With Castoran Creatures"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Complete the \u003Ca href=\u0022/wiki/Final_Preparations:_Castoran_Creatures\u0022 title=\u0022Final Preparations: Castoran Creatures\u0022\u003EFinal Preparations: Castoran Creatures\u003C/a\u003E achievement.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 5
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Visit Aurene\u0027s Scrying Pool\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Visit_Aurene%27s_Scrying_Pool_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Visit_Aurene%27s_Scrying_Pool",
+            "Text": "Visit Aurene\u0027s Scrying Pool"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "From \u003Ca href=\u0022/wiki/Eye_of_the_North_Waypoint\u0022 title=\u0022Eye of the North Waypoint\u0022\u003EEye of the North Waypoint\u003C/a\u003E, navigate to \u003Ca href=\u0022/wiki/Scrying_Pool\u0022 title=\u0022Scrying Pool\u0022\u003EScrying Pool\u003C/a\u003E, and select \u0022View Waiting Dawn\u0027s ascension with Isgarren.\u0022\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 6
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Meditate\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Meditate_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Meditate",
+            "Text": "Meditate"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "East of \u003Ca href=\u0022/wiki/The_Dueling_Halls\u0022 title=\u0022The Dueling Halls\u0022\u003EThe Dueling Halls\u003C/a\u003E Go to the location in the water, and perform any emote.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 7
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Find Signet\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Find_Signet_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Find_Signet",
+            "Text": "Find Signet"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "This signet is only visible if the previous steps have been completed. Head to \u003Ca href=\u0022/wiki/Doyen%27s_Adytum_Waypoint\u0022 title=\u0022Doyen\u0026#x27;s Adytum Waypoint\u0022\u003EDoyen\u0027s Adytum Waypoint\u003C/a\u003E and hop on the bouncing mushroom slightly northwest. The Gateway Signet is visible just northwest once you land.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 8
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Place Signet\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Place_Signet_map.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 3,
+          "TypeValue": {
+            "Link": "/wiki/Place_Signet",
+            "Text": "Place Signet"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Directly after picking up the signet, head southeast to the Guilded Frame. Interact with the frame to place the signet.\n"
+          }
+        }
+      ]
+    ]
+  },
+  {
+    "Name": "Into the Depths",
+    "Id": 9469,
+    "Link": "/wiki/Into_the_Depths",
+    "ColumnNames": [
+      "Number",
+      "Objective",
+      "Map",
+      "Location",
+      "Notes"
+    ],
+    "Entries": [
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 1
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Recently uncovered by one of the Astral Ward scholars at Deepwood Outpost.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_map_1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_location_1.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "In the tent north-east of the \u003Ca href=\u0022/wiki/Deepwood_Outpost_Waypoint\u0022 title=\u0022Deepwood Outpost Waypoint\u0022\u003EDeepwood Outpost Waypoint\u003C/a\u003E.\u003Cbr\u003EIt will first appear during the \u003Ca href=\u0022/wiki/Deeper_Revelations\u0022 title=\u0022Deeper Revelations\u0022\u003EDeeper Revelations\u003C/a\u003E story step \u0022Return to Castora with reinforcements and new information to pursue Vloxx.\u0022, then disappear upon advancing to the next story step, but it will reappear when revisiting the map with a character who has completed \u003Ca href=\u0022/wiki/Deeper_Revelations\u0022 title=\u0022Deeper Revelations\u0022\u003EDeeper Revelations\u003C/a\u003E.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 2
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Located somewhere near Gardesano\u0027s Atelier.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_map_2.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_location_2.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "On the floor above the \u003Ca href=\u0022/wiki/Gardesano%27s_Atelier\u0022 title=\u0022Gardesano\u0026#x27;s Atelier\u0022\u003EGardesano\u0027s Atelier\u003C/a\u003E. Doesn\u0027t appear until you are tasked with \u0022Seek out the High Steward of Galdra for help.\u0022\u003Cbr\u003EIt will also appear when revisiting the map with a character who has completed the chapter.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 3
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Hidden within the Spire of Exaltation. Only a high steward can reveal the way.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_map_3.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_location_3.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Within the Temple of the Blessed Mantle instance help \u003Ca href=\u0022/wiki/High_Steward_Fillics\u0022 title=\u0022High Steward Fillics\u0022\u003EHigh Steward Fillics\u003C/a\u003E open the passageway to Leyspring Hollows. The Worn Seer Tablet will be to the right of the passage on the wall.\n"
+          }
+        }
+      ],
+      [
+        {
+          "TypeDiscriminator": 0,
+          "TypeValue": {
+            "Number": 4
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Underground near the end of a long, dark, winding passageway.\n"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_map_4.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 4,
+          "TypeValue": {
+            "ImageLink": "/wiki/File:Into_the_Depth_location_4.jpg"
+          }
+        },
+        {
+          "TypeDiscriminator": 5,
+          "TypeValue": {
+            "Text": "Light all torch pillars in the dark passageway to Leyspring Hollows. The tablet is on the left wall of the entrance to the next room.\n"
           }
         }
       ]
