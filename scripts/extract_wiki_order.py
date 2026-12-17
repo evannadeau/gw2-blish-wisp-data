@@ -13,6 +13,9 @@ page's {{Achievement category infobox}} and row is the 0-based position of its
 story_instances.json: achievement id -> [story quest name, finish only (1 or 0)], for the achievements
 that belong to one story instance. Reads the exports and the public API (achievements, quests,
 stories), and data/story_achievements.json.
+
+story_instance_items.json: achievement id -> [[story quest name or "", item name], ...], one per API bit in
+bit order, for achievements whose items name the instance each is found in, "Item (Instance)".
 """
 import json
 import pathlib
@@ -24,6 +27,7 @@ import xml.etree.ElementTree as ET
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
 OUTPUT = DATA / "wiki_order.json"
 INSTANCES = DATA / "story_instances.json"
+ITEMS = DATA / "story_instance_items.json"
 API = "https://api.guildwars2.com/v2/"
 INFOBOX = re.compile(r"\{\{\s*Achievement category infobox(.*?)\n\}\}", re.I | re.S)
 ROW = re.compile(r"\{\{\s*Achievement table row\b", re.I)
@@ -214,6 +218,53 @@ def instances(rows, achievements, quests, stories, links):
     return result
 
 
+def parenthetical(text):
+    """("Item", "Instance") from "Item (Instance)", or (text, "") where it doesn't end in brackets."""
+    text = text.strip()
+    if text.endswith(")"):
+        depth = 0
+        for start in range(len(text) - 1, -1, -1):
+            depth += {")": 1, "(": -1}.get(text[start], 0)
+            if not depth:
+                return text[:start].strip(), text[start + 1:-1].strip()
+    return text, ""
+
+
+def instance_items(rows, achievements, quests, placed):
+    """Achievement id -> [[quest name or "", item name] per bit], where at least one item names a quest."""
+    names = {key(quest["name"]): quest["name"].strip() for quest in quests}
+
+    def only(candidates):
+        found = {names[key(c)] for c in candidates if key(c) in names}
+        return found.pop() if len(found) == 1 else None
+
+    result = {}
+    for achievement in achievements:
+        row = rows.get(achievement["id"], {})
+        meta = "CategoryDisplay" in achievement.get("flags", []) or row.get("type") == "meta"
+        # One already placed whole in an instance stays as it is.
+        if meta or achievement["id"] in PUBLIC or str(achievement["id"]) in placed:
+            continue
+
+        # What the wiki row's objectives link each bracketed name to: "([[Connecting the Pieces|Aether Escape]])".
+        linked = {}
+        for line in row.get("objectives", "").split("\n"):
+            raw = parenthetical(line)[1]
+            targets = [re.sub(r"\s*\(story\)$", "", t) for t in re.findall(r"\[\[([^\]|#]+)", raw)]
+            if only(targets):
+                linked[key(parenthetical(plain(line))[1])] = only(targets)
+
+        items = []
+        for bit in achievement.get("bits") or []:
+            item, place = parenthetical(plain(bit.get("text")))
+            # "The Dead End Bar\u2014Hard Boiled" is a hub, then the instance.
+            name = only([place]) or only(place.split("\u2014")) or linked.get(key(place)) if place else None
+            items.append([name or "", item if name else plain(bit.get("text"))])
+        if any(name for name, _ in items):
+            result[str(achievement["id"])] = items
+    return result
+
+
 def fetch(path):
     with urllib.request.urlopen(API + path, timeout=60) as response:
         return json.load(response)
@@ -238,9 +289,14 @@ def main(paths):
     print("%d achievements -> %s" % (len(result), OUTPUT))
 
     links = json.loads((DATA / "story_achievements.json").read_text(encoding="utf-8"))
-    placed = instances(table_rows(pages), fetch_achievements(), fetch("quests?ids=all"), fetch("stories?ids=all"), links)
+    rows, achievements, quests = table_rows(pages), fetch_achievements(), fetch("quests?ids=all")
+    placed = instances(rows, achievements, quests, fetch("stories?ids=all"), links)
     INSTANCES.write_text(json.dumps(placed, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8")
     print("%d achievements (%d finish only) -> %s" % (len(placed), sum(v[1] for v in placed.values()), INSTANCES))
+
+    items = instance_items(rows, achievements, quests, placed)
+    ITEMS.write_text(json.dumps(items, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8")
+    print("%d achievements -> %s" % (len(items), ITEMS))
 
 
 if __name__ == "__main__":
