@@ -1,0 +1,1246 @@
+rebuilt	4117 Honorary Olmakhan	20 cell same
+kept	4112 Lasting Bonds: What Comes Next	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4106 Lasting Bonds: What We Do Here	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4144 Lasting Bonds: Where We Come From	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4141 Rebooting IG-6417	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4108 Redeeming IG-6417	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4103 Repairing IG-6417	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3235 Cultural Attaché	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3178 Gift of Aurene	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3214 Quirky Quaggan Quest	28 cell same
+kept	3212 Thorough Sampling	lookup cell names enter entrance ground
+kept	4345 A Good Defense	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	4434 Big Bluffs Hunter	5 cell carried (wiki lookup), 20 cell same
+kept	4433 Crystal Attunement	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4383 Dark Tools for Dark Times	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4403 Exhibit Aye	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	4341 Full House	24 cell same
+rebuilt	4426 Good, Better, Nest	8 cell carried (wiki lookup), 40 cell same
+rebuilt	4406 In a Grain of Sand	12 cell carried (wiki lookup), 54 cell same
+kept	4430 Making Cents of Jahai	link differs
+rebuilt	4417 Memorabilia	8 cell carried (wiki lookup), 40 cell same
+rebuilt	4398 Poster Child	15 cell carried (wiki lookup), 60 cell same
+rebuilt	4387 Readathon	27 cell carried (wiki lookup), 57 cell same
+kept	4344 Requiem: Experiment 1	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4432 Requiem: Experiment 2	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4420 Requiem: Experiment 3	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4354 Requiem: Experiment 4	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4356 Requiem: Experiment 5	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4357 Requiem: Experiment 6	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4402 The Best Offense	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4376 The Convergence of Sorrow I: Elegy	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4362 The Convergence of Sorrow II: Requiem	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4577 Journeyman of the Forge	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4600 The Master of Music	columns differ: 
+rebuilt	4605 Thunderhead Peaks Treasure	26 cell carried (wiki lookup), 118 cell same
+rebuilt	7131 Astral Ward Research	28 cell same
+rebuilt	6972 Bringing Balance	2 cell carried (wiki lookup), 7 cell same
+rebuilt	7622 Cruising Amnytas: Balance to Bastionmere	8 cell same
+rebuilt	7630 Cruising Amnytas: Natural to Strength	8 cell same
+rebuilt	7176 Cultivate Celestial	3 cell carried (wiki lookup), 6 cell same
+kept	7144 Echoes of the Obscure	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	7034 Fantastic Flying Foxes	text rewritten since the snapshot
+rebuilt	7229 For a Rainy Day	4 cell carried (wiki lookup), 38 cell same
+kept	7041 Honorary Astral Ward	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	7053 Illuminating Amnytas	59 cell carried (wiki lookup), 271 cell same
+kept	7210 Jotun Skypiercer	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6990 Knowledge of the Elders	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	7035 Nourish Natural	5 cell carried (wiki lookup), 10 cell same
+rebuilt	6974 Nurture Knowledge	8 cell carried (wiki lookup), 16 cell same
+rebuilt	7222 Oblige Obscure	9 cell carried (wiki lookup), 18 cell same
+rebuilt	7039 Rank Doesn't Matter Here	6 cell carried (wiki lookup), 6 cell same
+kept	7049 Scales of Dragrimmar	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	7208 Solidifying Strength	6 cell carried (wiki lookup), 12 cell same
+kept	7111 Spire of the Forgotten	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	7232 Strength of the Unseen	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	7037 The Waylit Lantern	12 cell carried (wiki lookup), 30 cell same
+rebuilt	7205 Boundless Bringing Balance	2 cell carried (wiki lookup), 7 cell same
+rebuilt	6981 Continuous Cultivate Celestial	3 cell carried (wiki lookup), 6 cell same
+rebuilt	6983 Never-Ending Nurture Knowledge	8 cell carried (wiki lookup), 16 cell same
+rebuilt	7031 Nonstop Nourish Natural	5 cell carried (wiki lookup), 10 cell same
+rebuilt	7152 Omnipresent Oblige Obscure	9 cell carried (wiki lookup), 18 cell same
+rebuilt	7025 Sempiternal Solidifying Strength	6 cell carried (wiki lookup), 12 cell same
+kept	3090 Bloodstone Harvest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3089 Bloodstone Sightings	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3152 Burden of Choice	lookup cell names point
+rebuilt	6165 A Blooming Errand	3 cell carried (wiki lookup), 9 cell same
+kept	6261 A Guardian Once More	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6152 A Sampling of Snargle	4 cell carried (wiki lookup), 20 cell same
+kept	6455 Albax, the Unlucky	text rewritten since the snapshot
+kept	6333 Character Growth	lookup cell names for
+rebuilt	6175 Looking Back	18 cell carried (wiki lookup), 54 cell same
+kept	6356 Lost Lore	lookup cell names alternatively challenge following
+rebuilt	6290 Pure Enmity	16 cell same
+rebuilt	6381 The End of the Celestial Ministry	18 cell carried (wiki lookup), 52 cell same
+rebuilt	6448 The Fate of House zu Heltzer	4 cell carried (wiki lookup), 28 cell same
+kept	6074 Tracing the Tapestry	lookup cell names captain's council
+kept	6270 Winn's Favorite Patron	first table is vendor table: not read from wikitext
+kept	2373 A Study in Gold	text rewritten since the snapshot
+rebuilt	2602 No Mask Left Behind	23 cell carried (wiki lookup), 102 cell same
+rebuilt	2574 Treetop Retriever	1 cell carried (wiki lookup), 39 cell same
+kept	2227 Agent's Pack	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1750 Alpha Crafter	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1725 Ascalonian Catacombs Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2262 Auric Weapons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1780 Bandit Weapons Specialist	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2407 Bladed Armor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1710 Brewmaster	first table is vendor table: not read from wikitext
+kept	1723 Caudecus's Manor Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8966 Chromatic Resin Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1714 Citadel of Flame Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1719 Crucible of Eternity Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2360 Crusader's Pack	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3098 Destroyer Weapons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3635 Dress Rehearsal	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7110 Eagle Eye Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2811 Eldvin Monastery Brew of the Month Club	first table is vendor table: not read from wikitext
+kept	1731 Exotic Attire	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1727 Fine Dining	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1728 Fine Wining	first table is vendor table: not read from wikitext
+kept	8466 Full Moon Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1745 Grawl Archaeological Study	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2236 Hivemaster	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1718 Honor of the Waves Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1717 Hylek Historian	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1754 Koutalophile	first table is vendor table: not read from wikitext
+kept	1726 Krait Antiquarianism Study	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2190 Leystone Armor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2643 Lightbringer's Pack	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2052 Luminescent Coat	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	1779 Luminescent Footwear	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	1814 Luminescent Gloves	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2051 Luminescent Headgear	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	1825 Luminescent Leggings	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	1781 Luminescent Shoulderguard	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2569 Machined Axe	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2404 Machined Dagger	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2545 Machined Focus	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2300 Machined Greatsword	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2629 Machined Hammer	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2332 Machined Longbow	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2359 Machined Mace	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2641 Machined Pistol	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2454 Machined Rifle	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2290 Machined Scepter	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2192 Machined Shield	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2325 Machined Short Bow	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2282 Machined Staff	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2609 Machined Sword	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2235 Machined Torch	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2508 Machined Warhorn	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2628 Magister's Pack	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8745 Mini Collection—Janthir Wilds	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8048 Mini Collection—Secrets of the Obscure	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1709 Mini Collection—Set I	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1708 Mini Collection—Set II	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1707 Mini Collection—Set III	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1713 Ogre Expert	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2548 Old Tom	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8243 Polychromatic Armor Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2285 Priory's History	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3842 Raise the Banners: Amnoon Arbitrator	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3579 Raise the Banners: Amnoon Independence	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3560 Raise the Banners: Salute to Palawa Joko	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3846 Raise the Banners: Sunspear Support	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	1751 Rare Regalia	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3954 Recovered Resplendence	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2461 Scholar's Pack	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2402 Seeker of Lost Homework	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	8741 Slumbering Lightborne Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1722 Sorrow's Embrace Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1715 Style Guide	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3951 The Main Thrust	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1724 The Ruined City of Arah Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3895 Tip of the Spear	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8331 Titanplate Armor Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1730 Trash Collector	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	8544 True Sight Armor Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1721 Twilight Arbor Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1720 Uncanny Canner	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8475 Ursan Ornamented Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1729 Utility Utilizer	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2273 Vigil's Honor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2572 Warmaster's Pack	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2495 Whisper's Secret	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8166 Woad Armor Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2234 Zinn's Prize Student	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7005 Skyforged Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7665 Saryx Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3544 Abaddon's Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6058 Abyss Stalker Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1737 Aetherized Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4073 Alchemist Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2089 Balthazar's Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3394 Beastslayer Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4851 Bioluminescent Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3091 Bloodstone Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1778 Bloody Prince's Toybox	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4660 Branded Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5606 Bright Inquisitor Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	9095 Calligrapher's Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3003 Cavalier Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1732 Chaos Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8103 Chromatic Assassin Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6884 Collapsing Star Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2083 Crimson Lion Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5470 Dark Matter Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5201 Dark Wing Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2121 Daydreamer's Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4063 Dedicated Gardener	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4627 Defiant Glass Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4191 Desert King Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3297 Devoted Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6774 Dokkaebi Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2833 Dominator Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5080 Draconic Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8514 Dragon Essence Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1738 Dragon's Jade Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1739 Dreamthistle Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2130 Dwayna's Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3079 Embellished Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4897 Endless Ocean Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4339 Equinox Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5373 Eternal Forged Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5671 Etherbound Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8436 Foefire Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6632 Fox Fire Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3261 Frostforged Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1740 Fused Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2125 Gallant Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3170 Gargoyle Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4050 Glacial Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2490 Glittering Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6287 Gold Essence Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5323 Ice Reaver Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8541 Imperial Everbloom Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2586 Improvised Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4162 Inquest Mark II Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3448 Keepsake Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1741 Ley Line Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5435 Lorekeeper Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1742 Lovestruck Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4338 Mad Realm Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6030 Magical Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5843 Maguuma Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2756 Merciless Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8437 Mini Cuckoo Hatchling Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4161 Mini Griffon Hatchling Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4065 Mini Jackal Pup Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6028 Mini Shiba Pup Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3914 Mini Raptor Hatchling Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4656 Mini Skimmer Pup Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4811 Mini Skyscale Hatchling Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4340 Mini Springer Kit Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8836 Mini Turtle Hatchling Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2050 Mordrem Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8433 Mystical Beast Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7814 Necrotic Essence Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6767 New Kaineng Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4486 Orchestral Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1813 Pact Fleet Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	9102 Painter's Brilliance Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6891 Paladin's Decree Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1743 Phoenix Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2650 Plasma Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3023 Privateer Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6157 Red Crane Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6831 Reflective Koi Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2123 Scientific Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1733 Sclerite Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4996 Seven Reapers Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8849 Shade-Touched Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8026 Shadow Chevalier Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2087 Shadow Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3949 Shifting Sands Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5549 Shimmering Aurora Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5066 Skyscale Toy Training	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6816 Snow Garden Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2815 Soaring Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2904 Spectral Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6525 Steel Lotus Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1761 Tempest Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6571 Tigris Cub Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7744 Thundercrag Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2763 Timekeeper Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1735 Tormented Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6049 Venombite Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7573 Vinelord Edgebloom Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8285 Void Corrupted Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3899 War God's Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6060 White Tiger Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1746 Winter's Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2027 Wintersday Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1747 Zodiac Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6874 New Friends, New Adventures	15 cell same
+kept	6436 The Jade Vault	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6302 The Six	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6066 Turtle Unlock: Getting Stronger	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6408 Turtle Unlock: Starting Small	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6099 Turtle Unlock: Suiting Up	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8905 Restless Captain's Couture	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8958 The Most Extreme	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	9048 A Magical Journey	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	9021 Captain Leo the Relentless	10 cell carried (wiki lookup), 50 cell same
+kept	8919 Gwyl Rings	lookup cell names cave challenge hero
+kept	8961 Lost Loved Ones	lookup cell names crow's east nest
+rebuilt	8854 Memories of Another Time	10 cell carried (wiki lookup), 40 cell same
+kept	5687 Cloaked in Scales	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5537 Dragon Slayer Arms Master	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	5568 Poultry Protector	35 cell same
+rebuilt	6685 Investigative Record 1	10 cell same
+rebuilt	6690 Investigative Study 3	48 cell same
+kept	6687 Spoils of Chaos	a link in the text is gone
+kept	4159 Chairs of the World	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2792 Connoisseur of Confection	first table is absent: not read from wikitext
+kept	2765 Festive Imbiber	first table is absent: not read from wikitext
+rebuilt	4157 For Ravious	44 cell same
+kept	6776 Someone in Need	columns differ: Dialogue | Emote
+rebuilt	5436 Finding Sibaha	15 cell carried (wiki lookup), 62 cell same, 3 cell text extended
+rebuilt	3910 Master Bounty Hunter	6 cell carried (wiki lookup), 3 cell same
+rebuilt	3862 Bleached Bones	19 cell carried (wiki lookup), 125 cell same
+rebuilt	3773 Crystal Oasis Bounty Tour	30 cell carried (wiki lookup), 45 cell same
+kept	3625 Lost Lore of Crystal Oasis	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3570 Reins of the Raptor	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4825 Elder Taffy	first table is vendor table: not read from wikitext
+rebuilt	5447 Daily Tier 1 Sunqua Peak	12 cell same
+rebuilt	5449 Daily Tier 2 Sunqua Peak	12 cell same
+rebuilt	5437 Daily Tier 3 Sunqua Peak	12 cell same
+rebuilt	5446 Daily Tier 4 Sunqua Peak	12 cell same
+rebuilt	2245 Daily Recommended Fractal—Scale 24	12 cell same
+rebuilt	3204 Daily Recommended Fractal—Scale 74	12 cell same
+rebuilt	5024 Daily Bjora Marches Champion Hunter	11 cell carried (wiki lookup), 33 cell same
+kept	5045 Daily Bjora Marches Treasure Hunter	first table is absent: not read from wikitext
+kept	5032 Daily Raven Sanctum Blessing	template not read: flavor
+rebuilt	5684 Ooze Transportation 101	30 cell same
+rebuilt	5676 Ooze Transportation 102	30 cell same
+rebuilt	5677 Ooze Transportation 103	30 cell same
+rebuilt	5678 Ooze Transportation 201	30 cell same
+rebuilt	5679 Ooze Transportation 202	30 cell same
+rebuilt	5680 Ooze Transportation 203	30 cell same
+kept	3964 Astral Purification	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3999 Bookworm	120 cell same
+kept	4000 Brandstone Research	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3958 Corsair Keepsakes	a link in the text is gone
+kept	4027 Library Detective	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3995 Lost to Time	28 cell carried (wiki lookup), 182 cell same
+kept	4023 Mehdi's Grog	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4032 That Belongs in a Museum	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6116 A Raw Deal	columns differ: Race | Item | Merchant | Nearby objective
+rebuilt	6867 Champions of the Delve	4 cell carried (wiki lookup), 12 cell same
+kept	6869 Don't Mind If I Do!	columns differ: Race | Item | Merchant | Nearby objective
+rebuilt	6849 I'm Cutting You Off!	3 cell carried (wiki lookup), 9 cell same
+rebuilt	6880 Ongoing Investigations: The Jade Brotherhood	10 cell carried (wiki lookup), 30 cell same
+kept	6862 Party Animal	columns differ: Race | Item | Merchant | Nearby objective
+rebuilt	6423 Playing with the Infants	20 cell carried (wiki lookup), 120 cell same
+kept	5494 Pleasant Present	columns differ: Race | Item | Merchant | Nearby objective
+rebuilt	6877 The Deadliest Thing on Two Legs	18 cell same
+kept	3766 Carrot Collector	link differs
+kept	3596 Dwarven Remnants	a link in the text is gone
+rebuilt	3896 Hidden Carrot Hunt	40 cell same
+kept	3594 Lost Lore of Desert Highlands	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3831 Speak in Riddles	40 cell same
+kept	3884 Springer Backpacking	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3556 Domain of Vabbi Bounty Tour	30 cell carried (wiki lookup), 45 cell same
+kept	3555 Lost Lore of the Domain of Vabbi	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3887 Praise Joko!	46 cell carried (wiki lookup), 184 cell same
+rebuilt	3732 Scourge Buster	23 cell carried (wiki lookup), 102 cell same
+kept	4849 Zhaitasty	first table is vendor table: not read from wikitext
+rebuilt	6140 A Strange Diet	11 cell carried (wiki lookup), 55 cell same
+kept	6186 Dead Play	text rewritten since the snapshot
+kept	6369 Lighting Dragon's End	text rewritten since the snapshot
+rebuilt	6320 Respects Paid	54 cell same
+kept	1694 Coin Collector: Challenger Cliffs	lookup cell names hero point
+kept	1634 Coin Collector: Prospect Valley	lookup cell names armoranvil reinforce
+kept	1653 Coin Collector: Uplands	lookup cell names point
+rebuilt	3711 Elon Riverlands Bounty Tour	30 cell carried (wiki lookup), 45 cell same
+kept	3849 Equipment Tracker	lookup cell names point
+rebuilt	3604 Flameseeker Prophecies	30 cell same
+rebuilt	3629 Forgotten Debris	26 cell carried (wiki lookup), 104 cell same
+rebuilt	3826 Frequent Forgotten Teleporter	8 cell carried (wiki lookup), 27 cell same
+kept	3632 Lost Lore of Elon Riverlands	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3669 Magic Hunter	63 cell same, 1 cell text extended
+kept	3707 Skimmer Search	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6345 All to Code	1 cell carried (wiki lookup), 63 cell same
+rebuilt	6288 Take That, Bureaucrats!	1 cell carried (wiki lookup), 63 cell same
+rebuilt	6254 The Premium Tour	1 cell carried (wiki lookup), 63 cell same
+rebuilt	6323 The Scenic Route	1 cell carried (wiki lookup), 63 cell same
+rebuilt	6245 Tracking Number	1 cell carried (wiki lookup), 63 cell same
+rebuilt	6407 Echovald Unmade	5 cell carried (wiki lookup), 15 cell same
+rebuilt	6283 Kaineng Unmade	3 cell carried (wiki lookup), 12 cell same
+rebuilt	1385 All Bets Are Off	28 cell same
+rebuilt	1396 Memories in Your Hand	200 cell same
+kept	1392 Please Follow Me to the Exit	text rewritten since the snapshot
+rebuilt	335 Dive Master	36 cell carried (wiki lookup), 230 cell same
+kept	2128 Lion's Arch Exterminator	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3453 Llama Roundup	30 cell same
+rebuilt	4750 Skyscale Rider: Ascalon	14 cell carried (wiki lookup), 28 cell same
+rebuilt	4681 Skyscale Rider: Elona	15 cell carried (wiki lookup), 30 cell same
+rebuilt	4718 Skyscale Rider: Kryta	15 cell carried (wiki lookup), 30 cell same
+rebuilt	4677 Skyscale Rider: Living World Season 4	19 cell carried (wiki lookup), 38 cell same
+rebuilt	4672 Skyscale Rider: Maguuma Wastes	4 cell carried (wiki lookup), 8 cell same
+rebuilt	4691 Skyscale Rider: Ruins of Orr	7 cell carried (wiki lookup), 14 cell same
+rebuilt	4738 Skyscale Rider: Shiverpeak Mountains	14 cell carried (wiki lookup), 28 cell same
+rebuilt	4752 Skyscale Rider: Tarnished Coast	12 cell carried (wiki lookup), 24 cell same
+rebuilt	2906 Spirit of the Tiger	16 cell carried (wiki lookup), 39 cell same
+kept	5005 Festival Frequenter	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2030 For the Children!	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8852 Friend of Dragons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3920 Lunatic Court's Finery	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4998 Mad Armory: Carapace of Chaos	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5003 Mad Armory: Last Rites	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5069 Rimed Verdant Weapons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5004 Royal Flame Weapons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3393 The Crimson Assassin	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5240 The Glitched Adventure	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6031 The Goldclaw Holiday Collection	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2867 The Kaiser	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2880 The King Toad	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2860 The Storm Wizard	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2875 The Super Adventure	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2028 Toy Tonic Tippler	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1777 Tricks and Treats	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2768 Winter's Presence	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2029 Wintersday Toy Weapons Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	4312 Aspect Gatherer	260 cell same
+rebuilt	4322 Master Aspect Gatherer	50 cell same
+kept	4293 The Rise and Fall of Kookoochoo	text rewritten since the snapshot
+kept	6439 Aquatic Trash Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6505 Aquatic Treasure Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6330 Ascalonian Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8900 Castora Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6317 Desert Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6106 Desert Isles Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6506 Dragon's End Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6258 Echovald Wilds Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7114 Horn of Maguuma Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8168 Janthir Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6342 Kaineng Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6068 Krytan Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6344 Maguuma Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8554 Mistburned Barrens Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6363 Orrian Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6489 Ring of Fire Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6471 Saltwater Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6336 Seitung Province Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6179 Shiverpeaks Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6224 World Class Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6484 Avid Ascalonian Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8973 Avid Castora Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6509 Avid Desert Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6250 Avid Desert Isles Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6402 Avid Dragon's End Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6466 Avid Echovald Wilds Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7804 Avid Horn of Maguuma Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8246 Avid Janthir Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6192 Avid Kaineng Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6263 Avid Krytan Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6475 Avid Maguuma Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6227 Avid Orrian Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6339 Avid Ring of Fire Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6393 Avid Saltwater Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6264 Avid Seitung Province Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6153 Avid Shiverpeaks Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6110 Avid World Class Fisher	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6535 Investigative Study 1	40 cell same
+kept	6548 Molten Memorial	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6528 Ready Ore Not	64 cell same
+kept	3436 A Henge Away from Home	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3445 Awakening the Druid Stone	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3429 Lessons Learned	map image differs
+kept	3420 People Watching	text rewritten since the snapshot
+rebuilt	3440 Rock Collector	2 cell added, 238 cell same
+kept	3447 Sprouting the Druid Stone	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3402 The Druid Stone	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	8719 Champion of Orr	first table is absent: not read from wikitext
+kept	8615 Lightbringer	first table is absent: not read from wikitext
+kept	8598 Magister	first table is absent: not read from wikitext
+kept	8546 This is my story.	first table is absent: not read from wikitext
+kept	8575 Warmaster	first table is absent: not read from wikitext
+kept	7225 A New Friend	columns differ: Area | Map | Nearest Waypoint | Closest landmark | Location | Notes
+rebuilt	7018 A New Look	18 cell carried (wiki lookup), 24 cell same
+kept	7169 Astral Ward Armor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6963 I Got a Golden Ticket	first table is absent: not read from wikitext
+kept	7676 Oneiros-Spun Armor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7120 Rift Hunter Armor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6984 Skyscale Egg Infusions	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6993 Skyscale Growing Comforts	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7134 Skyscale Saddle Materials	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	7244 Weaponmaster Training	first table is vendor table: not read from wikitext
+rebuilt	8822 Incursive Investigation: Troubleshooting 1	16 cell same
+rebuilt	8831 Incursive Investigation: Troubleshooting 2	12 cell same
+kept	8810 Incursive Investigation: Troubleshooting 3	text rewritten since the snapshot
+rebuilt	7999 Amnytas Is Still Ours, Demons!	5 cell carried (wiki lookup), 10 cell same
+rebuilt	8041 Event Collection: Spire of Creation	4 cell carried (wiki lookup), 8 cell same
+rebuilt	7972 Event Collection: Spire of Redemption	4 cell carried (wiki lookup), 8 cell same
+rebuilt	8023 Event Collection: The Midnight Abyss	3 cell carried (wiki lookup), 6 cell same
+kept	7973 Missing Brood	lookup cell names inner nayos
+rebuilt	8096 What Was Before	55 cell same
+rebuilt	7705 Behind Demon Lines	16 cell carried (wiki lookup), 32 cell same
+kept	7689 Frode's Journal	lookup cell names after arina automatically
+rebuilt	7726 Loyalist Harrier	16 cell carried (wiki lookup), 32 cell same
+rebuilt	7718 No Chest Unopened	40 cell same
+rebuilt	7816 A Record of War: Balance	12 cell same
+rebuilt	7832 A Record of War: Knowledge	12 cell same
+rebuilt	7784 A Record of War: The Celestial	12 cell same
+rebuilt	7806 A Record of War: The Natural	12 cell same
+rebuilt	7777 A Record of War: The Obscure	1 cell carried (wiki lookup), 2 cell from wikitext, 12 cell same
+kept	7809 Illuminating Inner Nayos	lookup cell names altar's
+rebuilt	7799 Inner Nayos: Nyedra Surrounds Savior	6 cell carried (wiki lookup), 12 cell same
+rebuilt	7808 Shrine Finder	12 cell carried (wiki lookup), 72 cell same
+rebuilt	8161 A History Most Violent: Part 1	9 cell carried (wiki lookup), 46 cell same
+rebuilt	8205 A History Most Violent: Part 2	8 cell carried (wiki lookup), 37 cell same
+kept	8249 Build-a-Quaggan	lookup cell names a build complete
+kept	8706 Case 382: Titan Organ Smuggling	text rewritten since the snapshot
+kept	8292 Cryptid Chase	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	8266 Gettin' the Crew Together	2 cell carried (wiki lookup), 77 cell same, 1 cell text extended
+rebuilt	8584 Mursaat's Game	19 cell carried (wiki lookup), 46 cell same
+rebuilt	8610 Reading Between the Lines	20 cell same
+rebuilt	8564 Scouring the Archive	35 cell same
+kept	8309 Star-Crossed Lovers	lookup cell names 5 able appear
+kept	8153 Tales of the Lowland Wisps	a link in the text is gone
+kept	8175 Titan Researcher	a link in the text is gone
+rebuilt	8241 Event Collection: Central Janthir Syntri	6 cell carried (wiki lookup), 18 cell same
+kept	8256 Event Collection: Northeast Janthir Syntri	lookup cell names fervent tempest
+rebuilt	8229 Event Collection: Southeast Janthir Syntri	6 cell carried (wiki lookup), 12 cell same
+kept	8348 Event Collection: Southwest Janthir Syntri	lookup cell names help_gleaning_copse_clean_up_rotting_plants_and_clear_out_rotting_enemies
+rebuilt	8196 Shard Scouter	4 cell carried (wiki lookup), 20 cell same
+rebuilt	5357 Drizzlewood Historian	7 cell carried (wiki lookup), 18 cell same
+rebuilt	5424 Ears Wide Open	36 cell same
+kept	5376 Olaf Olafson's Secret	lookup cell names fine
+kept	5348 Shards of Jormag	text rewritten since the snapshot
+rebuilt	5409 Shiver at the Peaks	8 cell carried (wiki lookup), 32 cell same
+rebuilt	5413 Skyscale Rider: Drizzlewood Coast	12 cell same
+rebuilt	5423 Spiritual Renewal	11 cell carried (wiki lookup), 21 cell same
+rebuilt	5414 Treasure Sleuth	1 cell carried (wiki lookup), 27 cell same
+kept	5419 Tribune Weapons Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3256 Open Letters	7 cell carried (wiki lookup), 43 cell same
+kept	3390 Dreams of a Thorn	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3388 Shards of a Thorn	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3389 Sword Taxonomy	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7128 A Legendary Path: Astral Gifts	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8869 Acquiring Agaleus	lookup cell names chest
+kept	7098 Astral Bearing	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7051 Astral Footprints	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7219 Astral Grasp	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7096 Astral Heartbeat	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7240 Astral Stride	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7214 Astral Thought	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2646 Envoy Armor I: Experimental Armor	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3012 Envoy Armor II: Refined Armor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7802 That's Quality Armor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	8064 Tier 2 Legendary Armor: Suffused Obsidian	27 cell same
+kept	8093 Wow. That's Flashy Armor.	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8761 Unknown Nightmares: Experiments in the Shadows	lookup cell names interact to with
+kept	8723 Unknown Nightmares: Gift of Shadows	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8750 Unknown Nightmares: Gift of the Feast	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8743 Unknown Nightmares: Gift of the Mistburned Isles	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8730 Unknown Nightmares: Orrax Contained	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2351 Ad Infinitum I: Finite Result	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2557 Ad Infinitum II: Upper Bound	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2368 Ad Infinitum III: Unbound	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2295 Legendary Backpack: Ad Infinitum	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	8278 Legendary Weapon: Klobjarne Geirr Gifts	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3522 Aurora: Awakening	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3489 Aurora II: Empowering	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3499 Bitterfrost Frontier Master	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3500 Bloodstone Fen Master	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4035 Coalescence I: Unbridled	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4412 Coalescence II: The Gift	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4805 Coalescence III: Culmination	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3547 Draconis Mons Master	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3529 Ember Bay Master	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3491 Lake Doric Master	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	7829 Legendary Relics: Components	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	9183 Radiance of the Sun God	lookup cell names crafting legendary speak
+kept	3495 Siren's Landing Master	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4757 Visions of Dragonfall	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4765 Visions of Istan	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4770 Visions of Jahai	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4760 Visions of Kourna	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4774 Visions of Sandswept Isles	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4764 Visions of Thunderhead Peaks	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2571 Astralaria I: The Device	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2447 Astralaria II: The Apparatus	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2433 Astralaria III: The Mechanism	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2268 Astralaria IV: The Cosmos	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2355 Bolt I: The Experimental Sword	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2356 Bolt II: The Perfected Sword	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2480 Bolt III: Zap	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2990 Chuka and Champawat I: The Hunt	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2920 Chuka and Champawat I: Hunter's Journal	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2921 Chuka and Champawat II: Ambush	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2951 Chuka and Champawat III: Tigris	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2946 Chuka and Champawat III: Naturalist's Journal	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2974 Chuka and Champawat IV: A Nontraditional Family	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2933 Chuka and Champawat IV: Secluded Tour	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2913 Chuka and Champawat IV: Baby Book	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2943 Chuka and Champawat IV: Tiger Training Guide	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2637 Frenzy I: The Experimental Harpoon Gun	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2232 Frenzy II: The Perfected Harpoon Gun	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2409 Frenzy III: Rage	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2478 Frostfang I: The Experimental Axe	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2606 Frostfang II: The Perfected Axe	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2393 Frostfang III: Tooth of Frostfang	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2450 HOPE I: Research	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2354 HOPE II: Development	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2556 HOPE III: Prototype	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2250 HOPE IV: The Catalyst	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2270 Howler I: The Experimental Warhorn	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2588 Howler II: The Perfected Warhorn	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2260 Howler III: Howl	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2564 Incinerator I: The Experimental Dagger	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2458 Incinerator II: The Perfected Dagger	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2502 Incinerator III: Spark	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2642 Kamohoali'i Kotaki I: The Experimental Spear	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2306 Kamohoali'i Kotaki II: The Perfected Spear	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2535 Kamohoali'i Kotaki III: Carcharias	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2483 Kraitkin I: The Experimental Trident	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2522 Kraitkin II: The Perfected Trident	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2296 Kraitkin III: Venom	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2193 Kudzu I: The Experimental Longbow	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2311 Kudzu II: The Perfected Longbow	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2383 Kudzu III: Leaf of Kudzu	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	7233 Legendary Weapon: Bolt	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7250 Legendary Weapon: Eternity	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7226 Legendary Weapon: Frenzy	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6980 Legendary Weapon: Frostfang	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7189 Legendary Weapon: Howler	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7056 Legendary Weapon: Incinerator	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7149 Legendary Weapon: Kamohoali'i Kotaki	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8447 Legendary Weapon: Klobjarne Geirr	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7198 Legendary Weapon: Kraitkin	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7186 Legendary Weapon: Kudzu	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7190 Legendary Weapon: Meteorlogicus	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7161 Legendary Weapon: Quip	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7071 Legendary Weapon: Rodgort	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7084 Legendary Weapon: Sunrise	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7101 Legendary Weapon: The Bifrost	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7063 Legendary Weapon: The Dreamer	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7069 Legendary Weapon: The Flameseeker Prophecies	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7113 Legendary Weapon: The Juggernaut	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7174 Legendary Weapon: The Minstrel	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6967 Legendary Weapon: The Moot	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6968 Legendary Weapon: The Predator	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7183 Legendary Weapon: Twilight	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2441 Meteorlogicus I: The Experimental Scepter	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2391 Meteorlogicus II: The Perfected Scepter	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2449 Meteorlogicus III: Storm	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2528 Nevermore I: Ravenswood Branch	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2288 Nevermore II: Ravenswood Staff	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2336 Nevermore III: The Raven Staff	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2550 Nevermore IV: The Raven Spirit	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2389 Quip I: The Experimental Pistol	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2498 Quip II: The Perfected Pistol	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2524 Quip III: Chaos Gun	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2180 Rodgort I: The Experimental Torch	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2596 Rodgort II: The Perfected Torch	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2388 Rodgort III: Rodgort's Flame	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2253 Sunrise I: The Experimental Daysword	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2278 Sunrise II: The Perfected Daysword	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2630 Sunrise III: Dawn	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2530 The Bifrost I: The Experimental Staff	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2500 The Bifrost II: The Perfected Staff	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2187 The Bifrost III: The Legend	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2481 The Dreamer I: The Experimental Short Bow	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2610 The Dreamer II: The Perfected Short Bow	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2428 The Dreamer III: The Lover	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2479 The Flameseeker Prophecies I: The Experimental Shield	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2390 The Flameseeker Prophecies II: The Perfected Shield	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2536 The Flameseeker Prophecies III: The Chosen	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2438 The Juggernaut I: The Experimental Hammer	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2241 The Juggernaut II: The Perfected Hammer	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2468 The Juggernaut III: The Colossus	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2313 The Minstrel I: The Experimental Focus	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2213 The Minstrel II: The Perfected Focus	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2242 The Minstrel III: The Bard	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2177 The Moot I: The Experimental Mace	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2291 The Moot II: The Perfected Mace	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2374 The Moot III: The Energizer	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2534 The Predator I: The Experimental Rifle	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2503 The Predator II: The Perfected Rifle	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2280 The Predator III: The Hunter	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2420 Twilight I: The Experimental Nightsword	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2184 Twilight II: The Perfected Nightsword	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2183 Twilight III: Dusk	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4270 Beetle Feed	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4265 Beetle Juice	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4205 Beetle Saddle	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4204 Debbie's Cakes	first table is absent: not read from wikitext
+kept	4207 More Than a Hero	first table is absent: not read from wikitext
+kept	4186 More than a Hero, a Symbol	first table is absent: not read from wikitext
+kept	4235 Rude Awakening	first table is vendor table: not read from wikitext
+kept	4251 The Gandaran Service Medal	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4233 The Tyrian Service Medal	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4199 [FTT 101-107] Core Turret Dynamics	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4256 [FTT 201–407] Practicum in Advanced Dynamics	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	8291 A Hard Day's Work	8 cell carried (wiki lookup), 16 cell same
+kept	8327 Chasing Waterfalls: Lowland Shore	lookup cell names able also be
+rebuilt	8242 Competition Culture	6 cell carried (wiki lookup), 12 cell same
+rebuilt	8200 Hide-and-Seek: Bronze	48 cell same
+rebuilt	8253 Hide-and-Seek: Gold	48 cell same
+rebuilt	8167 Hide-and-Seek: Silver	48 cell same
+rebuilt	8194 Hunting in the Grasslands	5 cell carried (wiki lookup), 10 cell same
+rebuilt	8360 Hunting in the Tundra	5 cell carried (wiki lookup), 10 cell same
+rebuilt	8293 Hunting in the Wetlands	5 cell carried (wiki lookup), 10 cell same
+rebuilt	8173 Life in the Lowlands	1 cell added, 24 cell carried (wiki lookup), 113 cell same
+rebuilt	8358 Something Fishy	7 cell carried (wiki lookup), 14 cell same
+rebuilt	8319 Work with a Smile	8 cell carried (wiki lookup), 24 cell same
+rebuilt	8552 Missing Scout	4 cell carried (wiki lookup), 16 cell same
+kept	8461 Mount Balrior: Taker of Titan Trinkets	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4409 Mythwright Scholar	text rewritten since the snapshot
+rebuilt	6398 Cleanup Duty	80 cell same
+rebuilt	6299 Little Foxes in the Big City	51 cell carried (wiki lookup), 194 cell same
+rebuilt	6107 Read "The Secret of the Vault"	45 cell same
+kept	6461 The History of New Kaineng	map image differs
+rebuilt	6083 Light These Streets	47 cell carried (wiki lookup), 254 cell same
+rebuilt	6180 No-Fun Police	80 cell same
+kept	4079 New Year's Benevolence	first table is absent: not read from wikitext
+rebuilt	5297 Cache Hunter	10 cell carried (wiki lookup), 30 cell same
+kept	5284 Stormcaller Armsmaster	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	5325 Tengu Weapon Etchings	17 cell carried (wiki lookup), 51 cell same
+kept	3548 Into the Mind of Madness	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3498 Risen Research	text rewritten since the snapshot
+kept	3520 Storyteller: Abaddon	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3518 Storyteller: Balthazar	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3542 Storyteller: Dwayna	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3527 Storyteller: Grenth	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3536 Storyteller: Lyssa	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3481 Storyteller: Melandru	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3519 Student of Bartholos	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3075 Apprentice Kasandra's Notebook	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3060 Grand Savant Valis the Learned's Research Journal	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3071 The Memoirs of Justiciar Bauer	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4657 Helpful Hero	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4165 Lost in Transit	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4918 Additional Secrets of the Khan-Ur	first table is absent: not read from wikitext
+rebuilt	4932 An Eye for Detail	25 cell same
+kept	4939 Ballooning Targets	columns differ: Number | Objective | Location | Notes
+rebuilt	4991 Brand Stomped	10 cell carried (wiki lookup), 56 cell same
+rebuilt	4989 Eyes for Ears	96 cell same
+kept	4949 Grothmar Valley Historian	text lost
+kept	4902 Merchandise Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	5082 Party Guardian	6 cell carried (wiki lookup), 18 cell same
+kept	4936 Picante	first table is vendor table: not read from wikitext
+kept	4951 Secrets of the Khan-Ur	first table is absent: not read from wikitext
+kept	4931 VIP Access	first table is absent: not read from wikitext
+kept	9106 Infallible	link differs
+kept	9142 Raid God	first table is vendor table: not read from wikitext
+kept	3953 A Legend in the Flesh	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7675 Abomination Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5458 Abyssal Fractal Master	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1736 Acolyte of Dwayna	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1749 Ambrite Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6488 Antique Canthan Armor Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1734 Ascended Accoutrement	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2542 Ascended Recycling	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5591 Azure Dragon Slayer Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1782 Bioluminescence	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8853 Black Lion Gobblers Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8507 Blood Moon Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7696 Consecrated Saryx Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5570 Crimson Dragon Slayer Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5565 Dragon Fire Infuser	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5585 Dragon Ice Infuser	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5541 Dragon Slayer Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1753 Dungeoneer	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6903 Energized Tools of the Luxon Hunters	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3798 Exaltation of the Guardians	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1748 Exotic Hunter	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8965 Fast Constructor's Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3762 Final Sting	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5666 Forger of Draconic Fire	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5659 Forger of Draconic Ice	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1712 Fractal Master	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3577 Gate of Good-Byes	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3822 Glorify the Golden Heart	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	8780 Gobblers and Exchanges Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2279 Gold Fractal Master	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4335 Guide to Greater Understanding	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4337 Healing Heir	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5085 Illuminated Boreal Weapons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1744 Jormag Defense Guide	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3239 Koda's Blessing	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3753 Last Rites	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4336 Legend Builder	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8715 Lightborne Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6541 Lion's Memory	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2442 Luminate's Backplate	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2582 Machined Weapons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5647 Master of Draconic Fire	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5633 Master of Draconic Ice	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5351 Master of the Storms	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3950 May Her Name Bring a New Dawn	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3682 Might of the Vindictive	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	9014 Omnipotioned Power	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3634 Open Skies: Crystal Oasis	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3686 Open Skies: Desert Highlands	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3758 Open Skies: Domain of Vabbi	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3834 Open Skies: Elon Riverlands	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3662 Open Skies: Sunspear Wisdom	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3856 Open Skies: The Desolation	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2319 Pact Reformer	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3881 Recitation of the Litany of Deeds	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3525 Relic Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7685 Relics—Core Set 1	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8550 Relics—Core Set 2	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8363 Relics—Janthir Wilds Set 1	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8446 Relics—Janthir Wilds Set 2	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8725 Relics—Janthir Wilds Set 3	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7686 Relics—Secrets of the Obscure Set 1	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7684 Relics—Secrets of the Obscure Set 2	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7960 Relics—Secrets of the Obscure Set 3	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8959 Relics—Visions of Eternity Set 1	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	9101 Relics—Visions of Eternity Set 2	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3952 Rise of the Crescent	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3948 Ruins of the Warbeast	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8599 Scavenged Obsidian Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8501 Sea-Glass Wave Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8987 Seer-Enchanted Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8450 Serpent's Wrath Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7139 Shattered Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7180 Sin-Eater	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7234 Skyscale Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1752 Spirit Crafter	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3868 Staff of the Lost	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3639 Stonespite Cleaver	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	7030 Storm's Eye Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5271 Stormcaller Armaments Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6976 Stormforged Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8858 Strelitzia Crystallinum Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	8732 Teleportation Gizmos Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5252 Tengu Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3796 The Collection of Tribute	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3947 The Sun Is Silent for This One	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6854 Tools of the Luxon Hunters	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	1711 Treasure Hunter	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3776 Triumph of Conquests	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4778 Ultra Shiny	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2584 Uzolan's Mechanical Orchestra	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5545 Volcanic Stormcaller Armaments Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3898 Walk the Land	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3559 Washing the Brow	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	5890 Adventurous Spirit: Domain of Istan	15 cell carried (wiki lookup), 75 cell same
+rebuilt	6000 Bounty Hunter: Domain of Istan	30 cell carried (wiki lookup), 45 cell same
+kept	5871 Treasure Hunter: Darkrime Delves	text rewritten since the snapshot
+rebuilt	3137 Cami's Final Voyage	7 cell carried (wiki lookup), 21 cell same
+rebuilt	3113 Tablets of the Unseen	40 cell same
+kept	3129 Token Collector	a link in the text is gone
+rebuilt	7317 Tower Snoop	76 cell same
+rebuilt	6088 Aetherblade Shenanigans	7 cell carried (wiki lookup), 14 cell same
+rebuilt	6418 Bian's World Tour	7 cell carried (wiki lookup), 28 cell same
+rebuilt	6388 Purist Shenanigans	9 cell carried (wiki lookup), 18 cell same
+rebuilt	6150 Seitung Harbor Shenanigans	6 cell carried (wiki lookup), 12 cell same
+kept	6314 Spiritual Childcare	37 rows, snapshot had 38
+rebuilt	6460 Troubles from the Deep	6 cell carried (wiki lookup), 12 cell same
+rebuilt	6185 Eternal Aetherblade Shenanigans	7 cell carried (wiki lookup), 14 cell same
+rebuilt	6209 Eternal Purist Shenanigans	9 cell carried (wiki lookup), 18 cell same
+rebuilt	6265 Eternal Seitung Harbor Shenanigans	6 cell carried (wiki lookup), 12 cell same
+rebuilt	6447 Eternal Troubles from the Deep	6 cell carried (wiki lookup), 12 cell same
+rebuilt	6239 Illuminating Seitung Province	56 cell carried (wiki lookup), 280 cell same
+rebuilt	5133 A Hunger for Knowledge	4 cell carried (wiki lookup), 21 cell same
+rebuilt	5096 Bringing Light to the Darkness	18 cell carried (wiki lookup), 90 cell same
+rebuilt	5140 Idolatry	105 cell same
+rebuilt	5112 Koda Be Praised	3 cell carried (wiki lookup), 17 cell same
+kept	6040 Court Duty: Gathering Evidence	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6047 Court Duty: The King's Guest	1 cell carried (wiki lookup), 11 cell same
+kept	6048 Court Duty: Where Lunatics Dare	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4453 Mad Maleficence	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3943 Mad Mementos	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3922 Mad Memorial	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3939 Mad Mysteries	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3457 Extracurricular Studies of the Astral Kind	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	9082 As Above, So Below	1 cell carried (wiki lookup), 9 cell same
+rebuilt	8991 Feeling Loopy	5 cell carried (wiki lookup), 20 cell same
+kept	8971 Ghosts Need Friends Too	first table is absent: not read from wikitext
+rebuilt	8873 Grotto Aficionado	7 cell carried (wiki lookup), 2 cell from wikitext, 46 cell same
+rebuilt	9081 Help the Thirsty Old Captain	5 cell same
+rebuilt	8893 Hobbies of the Hullgardeners	1 cell carried (wiki lookup), 19 cell same
+rebuilt	8926 In Loving Memory	45 cell same
+kept	9011 Inquest Pest	link differs
+rebuilt	8894 Tropical Tomes	13 cell carried (wiki lookup), 65 cell same
+rebuilt	8981 Wavehawk Scritcher	92 cell same
+rebuilt	6942 Grim Investigation	30 cell same
+rebuilt	668 Caching Out	7 cell carried (wiki lookup), 28 cell same
+rebuilt	6577 Aether Investigation	20 cell same
+rebuilt	6561 Asset Recovery	20 cell same
+rebuilt	672 Blackout Cache	7 cell carried (wiki lookup), 28 cell same
+rebuilt	670 Cantle Cache	7 cell carried (wiki lookup), 28 cell same
+rebuilt	688 Cornered, Caught, Collared (2013)	20 cell same
+rebuilt	679 Don't Be Rude to the Brute	20 cell same
+rebuilt	683 Equipment Failure	20 cell same
+rebuilt	682 Faster Than Light	20 cell same
+rebuilt	6560 Investigative Study 2	30 cell same
+rebuilt	669 Mad Cache	7 cell carried (wiki lookup), 28 cell same
+rebuilt	677 Personal Space	20 cell same
+rebuilt	671 Shipshape Cache	7 cell carried (wiki lookup), 28 cell same
+rebuilt	6559 The Aetherblade Retreat	20 cell same
+rebuilt	675 Troll Cache	7 cell carried (wiki lookup), 28 cell same
+rebuilt	678 Unfriendly Skies	20 cell same
+rebuilt	673 Vexing Cache	7 cell carried (wiki lookup), 28 cell same
+rebuilt	674 Weeping Cache	7 cell carried (wiki lookup), 28 cell same
+rebuilt	7126 Illuminating Skywatch Archipelago	61 cell carried (wiki lookup), 280 cell same, 1 cell text extended
+rebuilt	7090 Island Discovery Tour	21 cell same
+rebuilt	7038 Off to See the Wizard's Tower	24 cell same
+rebuilt	7027 Protector of Droknar's Light	11 cell carried (wiki lookup), 22 cell same
+rebuilt	7159 Protector of Jade Mech Habitation Zone 03	5 cell carried (wiki lookup), 10 cell same
+kept	7081 Protector of the Beacon of Ages and Garenhoff	text rewritten since the snapshot
+rebuilt	7095 Protector of the Rata Novus Promenade and Primal Maguuma	12 cell carried (wiki lookup), 24 cell same
+rebuilt	7079 Protector of the Skyward Marches	7 cell carried (wiki lookup), 14 cell same
+rebuilt	7055 Rise and Shrine	39 cell carried (wiki lookup), 205 cell same, 1 cell text extended
+rebuilt	7119 Eternal Off to See the Wizard's Tower	24 cell same
+rebuilt	7200 Eternal Protector of Droknar's Light	11 cell carried (wiki lookup), 22 cell same
+rebuilt	7179 Eternal Protector of Jade Mech Habitation Zone 03	5 cell carried (wiki lookup), 10 cell same
+kept	7241 Eternal Protector of the Beacon of Ages and Garenhoff	text rewritten since the snapshot
+rebuilt	7191 Eternal Protector of the Rata Novus Promenade and Primal Maguuma	12 cell carried (wiki lookup), 24 cell same
+rebuilt	7042 Eternal Protector of the Skyward Marches	7 cell carried (wiki lookup), 14 cell same
+kept	2626 Bo	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2476 Dark Harvest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2255 Fix-r-Upper	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2621 Glint's Bastion	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2220 Horologicus	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2418 The North Wind	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2432 Wild Abandon	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2452 Ydalir	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2221 Yggdrasil	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2529 Mistward Headwrap	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2258 Mistward Legguards	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2375 Mistward Pauldrons	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2413 Mistward Plate	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2302 Mistward Warboots	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2585 Mistward Warfists	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3597 Cursed Flintlock	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3756 Expurgation	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3768 Fang of Mokèlé	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3848 Guerrilla Arc	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3787 Guide for the Lost	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3621 Silence of a Thousand Years	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3893 The Cutting Edge	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3685 Veilrender	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3745 Warpblade	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6337 Crushing Weight	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6073 Dichotomy	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6413 Gravity	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6262 Percussive Maintenance	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6467 Possession	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6295 Prima Donna	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6495 Purifier	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6093 Quietus	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6167 The Keenest Cut	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6390 Ministry-Approved Bladesworn	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6417 Ministry-Approved Catalyst	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6108 Ministry-Approved Harbinger	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6163 Ministry-Approved Mechanist	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6168 Ministry-Approved Specter	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6289 Ministry-Approved Untamed	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6233 Ministry-Approved Vindicator	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6485 Ministry-Approved Virtuoso	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6220 Ministry-Approved Willbender	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	9044 A Hunt for the Ages	lookup cell names beast defend during
+kept	8917 Ancient Investigator	columns differ: Number | Objective | Notes
+kept	9022 Emergent Metamorphosis	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	9072 Forest Caretaker	2 cell carried (wiki lookup), 34 cell same
+rebuilt	8938 Huntmaster of Castora	20 cell same
+rebuilt	9083 Inquest Saboteur	7 cell carried (wiki lookup), 21 cell same
+rebuilt	8933 Leading from the Front	9 cell carried (wiki lookup), 27 cell same
+kept	8937 Starlit Tourist	link differs
+rebuilt	8909 Sylvan Shapeshifter	6 cell carried (wiki lookup), 18 cell same
+rebuilt	4177 Master Diver	20 cell carried (wiki lookup), 50 cell same
+kept	5451 Another Side, Another Story	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5442 Respect for the Dead	first table is absent: not read from wikitext
+rebuilt	5682 Ooze Herding	30 cell same
+rebuilt	5241 Unintended Coursework	30 cell same
+rebuilt	6882 Documenter of Secrets, Under 3	12 cell same
+rebuilt	7935 Seed Generation, Under 3	12 cell same
+rebuilt	6886 Tester of Secrets, Under 3	2 cell carried (wiki lookup), 30 cell same
+rebuilt	563 Glutton for Punishment	6 cell same
+rebuilt	861 Tough Customer, World 1	66 cell same
+rebuilt	859 Tough Customer, World 2	60 cell same
+rebuilt	553 Bachelor of Secrets, World 1	24 cell same
+kept	2865 Master of Decor, World 1	text rewritten since the snapshot
+kept	4652 Super Adventurer's Quest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2846 Master of Decor, World 2	a link in the text is gone
+rebuilt	874 Master of Secrets, World 2	68 cell same
+kept	4655 Super Adventurer's Quest 2	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2453 Archeotech Adept	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	2554 Champion Chak Hunter	lookup cell names achievement icon
+rebuilt	6792 All Bets Are Still Off	28 cell same
+rebuilt	6799 Investigative Record 3	1 cell carried (wiki lookup), 9 cell same
+rebuilt	6812 Investigative Study 5	2 cell carried (wiki lookup), 42 cell same, 1 cell text extended
+kept	6794 Please Follow Me to the Exit Again	text rewritten since the snapshot
+rebuilt	3759 Acrid Springs Recovery	68 cell same
+rebuilt	3683 Cleansing Tormented Remnants	45 cell same
+kept	3871 Jackal Reconnaissance	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	3633 Lost Lore of the Desolation	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	3593 Path of the Gods	8 cell carried (wiki lookup), 27 cell same
+rebuilt	3737 Shadows Provisions	30 cell carried (wiki lookup), 95 cell same
+rebuilt	3812 The Desolation Bounty Tour	30 cell carried (wiki lookup), 45 cell same
+rebuilt	6269 Cryptseeker	5 cell carried (wiki lookup), 19 cell same
+rebuilt	6285 Cultures of Echovald: The Kurzicks	9 cell carried (wiki lookup), 18 cell same
+rebuilt	6219 Lighting the Echovald Wilds	56 cell carried (wiki lookup), 298 cell same
+kept	6203 To Greater Heights	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6274 What Did the Shrine Guardians Say?	50 cell carried (wiki lookup), 195 cell same
+kept	3383 Cin Business	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3300 Letters from E	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	3309 Master of Puppets	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	4790 Scholar of Ahdashim	18 cell same
+kept	6702 Aurene's Facet of Crystal	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6813 Aurene's Facet of Fire	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6878 Aurene's Facet of Life	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6771 Aurene's Facet of Persuasion	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6590 Aurene's Facet of Plant	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6562 Aurene's Facet of Shadows	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6698 The Facet of Crystal and Fury	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6815 The Facet of Fire and Destruction	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6773 The Facet of Ice and Persuasion	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6633 The Facet of Plant and Mind	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6558 The Facet of Shadow and Death	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6866 The Facet of Water and Life	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	7781 Astral Ward Arsenal	2 cell carried (wiki lookup), 23 cell same
+rebuilt	1835 Go for the Gold	13 cell carried (wiki lookup), 106 cell same, 1 cell text extended
+rebuilt	1810 Lost Badges	30 cell carried (wiki lookup), 90 cell same
+kept	6979 Comrades in Arms	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6965 Secrets Obscured	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	7151 Secrets Unobscured	3 cell carried (wiki lookup), 21 cell same
+kept	7048 Sorrow's Lost	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	7948 Tyrian Taste Testing	11 cell carried (wiki lookup), 44 cell same
+rebuilt	6989 Zojja's Journal: Devastated Garenhoff	3 cell carried (wiki lookup), 17 cell same
+rebuilt	7103 Zojja's Journal: Droknar's Light	4 cell carried (wiki lookup), 16 cell same
+rebuilt	7207 Zojja's Journal: Jade Mech Habitation Zone 03	4 cell carried (wiki lookup), 16 cell same
+rebuilt	6969 Zojja's Journal: Primal Maguuma	4 cell carried (wiki lookup), 16 cell same
+rebuilt	7199 Zojja's Journal: Rata Novus Promenade	3 cell carried (wiki lookup), 17 cell same
+rebuilt	6962 Zojja's Journal: Skyward Marches	3 cell carried (wiki lookup), 13 cell same
+kept	9132 Castoran Coral: Vault Dispatch	lookup cell names 1 200
+kept	8343 The Falling Star: Crafting List	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	8262 The Falling Star: Vault Dispatch	6 cell carried (wiki lookup), 39 cell same
+rebuilt	8616 The Wayward Wisp: Vault Dispatch	5 cell carried (wiki lookup), 22 cell same
+rebuilt	8635 The Wayward Wisp: Wisp Outreach	20 cell same
+kept	3270 Golden Generosity	first table is absent: not read from wikitext
+kept	4054 Holiday Food Drive	first table is absent: not read from wikitext
+kept	3254 Silver for the Season	first table is absent: not read from wikitext
+rebuilt	7680 In It Together	12 cell same
+rebuilt	7670 Well-Versed	9 cell carried (wiki lookup), 36 cell same
+kept	6760 Investigative Record 2	a link in the text is gone
+rebuilt	6756 Investigative Study 4	1 cell carried (wiki lookup), 41 cell same
+rebuilt	1098 Krait Bane	6 cell carried (wiki lookup), 12 cell same
+rebuilt	6762 Tower of Treasures	20 cell same
+kept	1092 Toxic Krait Historian	text rewritten since the snapshot
+kept	4758 Mystic Benefactor	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4896 Gourmet Training	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	2489 Jungle Totem Hunter	lookup cell names blossom building challenge
+rebuilt	2566 Sky Commander	10 cell carried (wiki lookup), 15 cell same
+kept	8925 Cultural Exchange	link differs
+kept	8990 Wavehawk Fundamentals	columns differ: Number | Objective | Map | Object name | Notes
+kept	8988 Digging for Knowledge	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	8887 Inquest Insight	8 cell carried (wiki lookup), 40 cell same
+kept	8946 The Doorstep of Divinity	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5211 Clad for the North	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5209 Delving for Treasure	text rewritten since the snapshot
+rebuilt	5234 Fallen from the Summit	40 cell same
+kept	5188 Minis of Steel	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5224 Searching for Inspiration	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5206 Weapons of Steel	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5185 Cinder Steeltemper's Footsteps	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5196 Nicabar Steelweaver's Footsteps	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5237 Ranoah Grindsteel's Footsteps	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5208 Ryland Steelcatcher's Footsteps	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5229 Vishen Steelshot's Footsteps	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	4708 Championship Bout	36 cell same
+rebuilt	4686 Chasing Waterfalls	36 cell same
+rebuilt	4705 Hat Trick	9 cell same
+kept	4714 Newborn Skyscales	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4707 Skyscale Scales	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4719 Skyscale Medicine	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4667 Skyscale Fever	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4666 Skyscale Eggs	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4712 Saving Skyscales	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4746 Skyscale of Air	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4684 Skyscale of Blood	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4665 Skyscale of Courage	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4695 Skyscale of Death	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4680 Skyscale of Earth	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4736 Skyscale of Fear	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4694 Skyscale of Fire	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4711 Skyscale of Growth	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4678 Skyscale of Ice	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4730 Skyscale of Life	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4724 Skyscale of Spirit	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4704 Skyscale of Water	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4693 Raising Skyscales	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4671 Skyscale Care	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4725 Skyscale Treats	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4733 Skyscale Toys	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4675 Troublesome Skyscales	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4692 Skyscale Lost	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4662 Skyscale Reflexes	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4710 Skyscale Stealth	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4745 Riding Skyscales	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	4709 Skyscale Saddle	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4668 Skyscale Flight	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6863 Anguish Manifest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6847 Bloodthirst Manifest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6875 Fury Manifest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6865 Hunger Manifest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6920 Special Ops Advanced Course 1	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6900 Special Ops Advanced Course 2	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5686 Special Ops Armor Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5495 Special Ops Basic Course 1	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6908 Special Ops Basic Course 2	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6912 Special Ops Basic Course 3	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	6928 Special Ops Final Course	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	6860 Terror Manifest	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5035 Master of the Ancestral Forge	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5020 The Hunger	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	5042 Ancient Weaponeer	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+kept	5030 Bjora Marches Historian	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	5054 East Bjora Marches Treasure Hunter	44 cell same
+rebuilt	5027 Essence Looter	45 cell same
+rebuilt	5044 Hunting Champions	11 cell carried (wiki lookup), 33 cell same
+kept	5038 Mysteries of the Raven Sanctum	template not read: flavor
+kept	1264 Spreading Wintersday Joy	first table is absent: not read from wikitext
+kept	4051 (Annual) Season's Generosity	first table is absent: not read from wikitext
+kept	4044 The Giving Spirit	first table is vendor table: not read from wikitext
+kept	8753 Work Hard for Now	columns differ: Number | Objective | Map | Area | Nearest Waypoint | Nearest-neighbor Order | Notes
+rebuilt	4642 Warclaw Companion	24 cell same
+rebuilt	4637 Perfect Fit	6 cell carried (wiki lookup), 26 cell same
+kept	4647 Savage Scholar	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+kept	4634 Warclaw Emblem	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+rebuilt	6933 Mists Research	24 cell same
+rebuilt	8465 Infinite Arrow Cart	15 cell same
+rebuilt	8512 Infinite Ballista	4 cell carried (wiki lookup), 14 cell same
+rebuilt	8441 Infinite Catapult	3 cell carried (wiki lookup), 15 cell same
+rebuilt	8481 Infinite Flame Ram	3 cell carried (wiki lookup), 15 cell same
+rebuilt	8498 Infinite Shield Generator	3 cell carried (wiki lookup), 12 cell same
+rebuilt	8497 Infinite Siege Golem	1 cell carried (wiki lookup), 17 cell same
+rebuilt	8493 Infinite Trebuchet	3 cell carried (wiki lookup), 15 cell same
+not added	185 Manor Magnate	no Map or Notes column
+not added	186 Catacombs Conqueror	no Map or Notes column
+not added	187 Master of Arah	no Map or Notes column
+not added	188 Sorrow's Subjugator	no Map or Notes column
+not added	189 Twilight's Idol	no Map or Notes column
+not added	190 Sanctuary Savior	no Map or Notes column
+not added	191 Citadel of Flame Foe	no Map or Notes column
+not added	192 Eternity's Epitome	no Map or Notes column
+not added	552 Associate of Secrets, World 1	no Map or Notes column
+not added	554 Master of Secrets, World 1	no Map or Notes column
+not added	556 Associate of Baubles, World 1	no Map or Notes column
+not added	558 Master of Baubles, World 1	no Map or Notes column
+not added	865 Associate of Secrets, World 2	no Map or Notes column
+not added	3015 Informed Politics	the link is to a section of a page of several achievements
+not added	4075 (Annual) Celestial Challenger	no Map or Notes column
+not added	4503 It's Getting Hot in Here	no Map or Notes column
+not added	4559 Dwarven Room Raider	no Map or Notes column
+not added	4564 Grand Prize	no Map or Notes column
+not added	4581 The Ironhammer Throne	no Map or Notes column
+not added	4590 No One Was Using It Anyway	no Map or Notes column
+not added	4907 Daily Grothmar Concert Participant	no Map or Notes column
+not added	4921 Master Concert Promoter	no Map or Notes column
+not added	4922 Champion of All	no Map or Notes column
+not added	4927 Stealing the Limelight	no Map or Notes column
+not added	4960 The Show Must Go On	no Map or Notes column
+not added	4967 Master of Ceremonies	no Map or Notes column
+not added	4970 Demolition Derby Don	no Map or Notes column
+not added	4995 Professional Bouncer	no Map or Notes column
+not added	5077 Celestial Challenger	no Map or Notes column
+not added	5078 Continual Celestial Challenger	no Map or Notes column
+not added	5081 Blessing of the Celestials	no Map or Notes column
+not added	5192 Heating Up the Delves	no Map or Notes column
+added	5474 Paratrooper	2 rows, columns Step | Hint | Closest waypoint or point of interest | Note
+not added	5603 Favored of the Celestials	no Map or Notes column
+not added	5900 Return to Darkrime Delves	no Map or Notes column
+not added	5968 Revenge of the Metal Legion	no Map or Notes column
+not added	6127 Shock-Wave Jumper	the achievement lists no objectives to line rows up with
+not added	6160 Ultimate Dragon Champion	4 rows for 5 objectives
+not added	6217 Jade Sea Warfare	7 rows for 18 objectives
+not added	6260 Tsunami Dodger	the achievement lists no objectives to line rows up with
+not added	6372 Lutgardis Maestro	no Map or Notes column
+not added	6456 Untarnished Spirit	the achievement lists no objectives to line rows up with
+not added	6470 The Floor Is Void	the achievement lists no objectives to line rows up with
+not added	6496 Dragon Pacifier	the achievement lists no objectives to line rows up with
+added	8062 Tower Bibliophile	4 rows, columns Number | Objective | Name | Location | Notes
+not added	8239 It's Going to Be a Long Day	no Map or Notes column
+not added	8240 Storm Clouds over Janthir	no Map or Notes column
+not added	8255 Animal Analysis	no Map or Notes column
+not added	8269 Seed Savvy	no Map or Notes column
+not added	8279 Everyone Loves Democracy	no Map or Notes column
+not added	8310 We Vote On It	no Map or Notes column
+not added	8312 Wildlife Research	no Map or Notes column
+not added	8339 Strangers among Lands	no Map or Notes column
+not added	8355 Chatted by Fire	no Map or Notes column
+not added	8451 Battle's Eve	no Map or Notes column
+not added	8482 Show Me Those Moves, Isgarren!	no Map or Notes column
+not added	8486 Weekly Raids: Janthir Wilds	no Map or Notes column
+not added	8491 Life of the Party	no Map or Notes column
+not added	8492 The Queen of Battle	no Map or Notes column
+not added	8494 Sweet Moves, You Have	no Map or Notes column
+not added	8713 A Titanic Voyage	no Map or Notes column
+not added	8749 Home Sweet Homestead: A Concert for the Ages	no Map or Notes column
+not added	8855 This Can't Be Good	no Map or Notes column
+not added	8877 Dazzle Them with Wits	no Map or Notes column
+not added	8878 Crew Overboard!	no Map or Notes column
+not added	8891 Unscheduled Departures	no Map or Notes column
+not added	8896 The Enemy of My Enemy Is Still My Enemy	no Map or Notes column
+not added	8911 Daily Birdie Benefactor	no Map or Notes column
+not added	8944 Flawless Hacker	no Map or Notes column
+not added	8949 Overindulgence	no Map or Notes column
+not added	8970 Nautical Divination	no Map or Notes column
+not added	8974 Tyrian Alliance Field Operative	no Map or Notes column
+not added	9017 Beneath the Canopy	no Map or Notes column
+not added	9028 Birdie Benefactor	no Map or Notes column
+not added	9036 Eyes, Ears, and Arms	no Map or Notes column
+not added	9043 Accessing Random Memories	no Map or Notes column
+not added	9047 Cuckoo Clock	no Map or Notes column
+not added	9070 No Witnesses	no Map or Notes column
+not added	9080 Zeba Deserves Better	no Map or Notes column
+not added	9084 In for a Copper...	no Map or Notes column
+not added	9085 Dazzle Them with Glitz	no Map or Notes column
+not added	9088 Black Lion Stolen Goods Recovery—Basic	the link is to a section of a page of several achievements
+not added	9092 Black Lion Stolen Goods Recovery—Full	the link is to a section of a page of several achievements
+added	9244 Mists Research: Strife Unending	11 rows, columns Number | Objective | Notes
+added	9250 An Imperial Inquiry	20 rows, columns Number | Objective | Map | Location | Notes
+not added	9266 Relics—Visions of Eternity Set 3	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+added	9268 Alliance Supporter	8 rows, columns Number | Objective | Map | Notes
+not added	9269 Astute Candidate	no Map or Notes column
+not added	9274 Synergetics Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+not added	9284 Divitium Nava	no Map or Notes column
+not added	9290 Artificer's Rise Jumping Puzzle	no Map or Notes column
+added	9294 Gregorios the Beautiful	2 rows, columns Number | Objective | Map | Location | Notes
+added	9297 A Crustacean Calamity	5 rows, columns Number | Objective | Map | Location | Closest waypoint | Notes
+added	9304 Path of the Divine	13 rows, columns Number | Objective | Nearest POI | Notes
+added	9308 Infiltration Improvisation	13 rows, columns Number | Objective | Object Name | Notes
+added	9309 Sacking the Inquest	7 rows, columns Number | Objective | Location | Notes
+added	9318 The Uplift	8 rows, columns Number | Objective | Map | Location | Notes
+not added	9319 Meticulous Craftsperson	no Map or Notes column
+added	9321 Scholar of the Garden	13 rows, columns Number | Objective | Location | Notes
+added	9329 Inquest Instigator	9 rows, columns Number | Objective | Notes
+not added	9332 Stalwart Candidate	no Map or Notes column
+not added	9340 Ascension's End	no Map or Notes column
+not added	9344 Glimmering Resin Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+added	9350 Malicious Intent	5 rows, columns Number | Objective | Map | Notes
+added	9353 Chak Studies	3 rows, columns Number | Objective | Map | Notes
+not added	9361 Relics—Visions of Eternity Set 4	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+not added	9368 Operation Fetch	{{collection table header}}: the type, subtype and hint columns come from the wiki's item data
+added	9377 Historian of the Leyspring	8 rows, columns Number | Objective | Notes
+added	9397 The All-Seeing Eye	15 rows, columns Number | Objective | Map | Location | Notes
+added	9401 Bane of Inquest	7 rows, columns Number | Objective | Notes
+not added	9410 Daily Inquest Cache Jumping Puzzle	no Map or Notes column
+not added	9416 Legendary Weapon: Wages of Stars	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+not added	9420 Natural-Born Beetle	no Map or Notes column
+not added	9428 Above and Beyond Security	no Map or Notes column
+added	9430 The Helmsmen of the Leyspring	5 rows, columns Number | Objective | Map | Location | Closest waypoint | Notes
+added	9433 The Tale of Bessie	12 rows, columns Number | Objective | Map | Notes
+not added	9437 Shining Ward Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+not added	9439 No Teleportation Needed	no Map or Notes column
+not added	9440 Bleeding Edge Inquest Weapon Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+not added	9441 Inquest Cache Jumping Puzzle	no Map or Notes column
+added	9450 Final Preparations: Castoran Creatures	5 rows, columns Number | Objective | Map | NPCs | Notes
+added	9451 Final Preparations	8 rows, columns Number | Objective | Map | Object name | Notes
+not added	9455 Steward Crash Course	no Map or Notes column
+not added	9467 Daily Coleopteran Cavern Jumping Puzzle	no Map or Notes column
+not added	9468 Coleopteran Cavern Jumping Puzzle	no Map or Notes column
+added	9469 Into the Depths	4 rows, columns Number | Objective | Map | Location | Notes
+not added	9479 Mini Terrier Pup Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+not added	9481 Lounge Pass Collector	{{collection table}}: the type, subtype and hint columns come from the wiki's item data
+not added	9715 Monument to World vs. World Mastery	first table is hall of monuments objectives table: not read from wikitext
+not added	9819 Monument to Player vs. Player Mastery	first table is hall of monuments objectives table: not read from wikitext
+not added	10076 Monument to Fundamentals Mastery	first table is hall of monuments objectives table: not read from wikitext
+not added	10119 Sun Core Weapon Collection	{{collection table}}: the type, subtype and hint columns come from the wiki's item data

@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Rebuild data/achievement_data.json from the public API and Guild Wars 2 Wiki Special:Export files.
 
-Usage: python3 scripts/build_achievement_data.py EXPORT.xml [EXPORT.xml ...]
-
-Export the "... (achievements)" category pages and pass every export in one run.
+Usage: python3 scripts/build_achievement_data.py [EXPORT.xml ...]
+With no files, reads every source/wiki/*.xml (the category pages and the achievement pages exported from the wiki).
 
 Every achievement the API lists gets an entry. An entry that was in the old snapshot (the file as of
 commit SNAPSHOT) keeps what the snapshot had: links, game text and hint with their wiki markup,
@@ -24,7 +23,7 @@ import sys
 import urllib.error
 import urllib.parse
 
-from extract_wiki_order import DATA, ROW, fetch, fetch_achievements, plain, read_pages
+from extract_wiki_order import DATA, ROW, WIKI, fetch, fetch_achievements, plain, read_pages
 
 OUTPUT = DATA / "achievement_data.json"
 VERSION = DATA / "version.json"
@@ -347,6 +346,7 @@ def serialise(entries):
 
 
 def main(paths):
+    paths = paths or sorted(str(path) for path in WIKI.glob("*.xml"))
     if not paths:
         sys.exit(__doc__)
     rows = table_rows(read_pages(paths))
